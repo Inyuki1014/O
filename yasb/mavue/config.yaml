@@ -1,0 +1,416 @@
+watch_stylesheet: true
+watch_config: true
+debug: false
+komorebi:
+  start_command: "komorebic start"
+  stop_command: "komorebic stop"
+  reload_command: "komorebic stop && komorebic start"
+bars:
+  primary-bar:
+    enabled: true
+    screens: ["*"]
+    class_name: "yasb-bar"
+    alignment:
+      position: "top"
+      center: false
+    blur_effect:
+      enabled: true
+      acrylic: false
+      dark_mode: true
+      round_corners: true
+      border_color: None
+    window_flags:
+      always_on_top: false
+      windows_app_bar: true
+    dimensions:
+      width: "100%"
+      height: 32
+    padding:
+      top: 4
+      left: 6
+      bottom: 0
+      right: 6
+    widgets:
+      left:
+        [
+          "home",
+          "app_menu",
+          "komorebi_workspaces",
+          "apps",
+          "komorebi_active_layout",
+          "active_window",
+        ]
+      center:
+        ["clock", "hardware-grouper", "wallpapers", "quick_launch", "battery"]
+      right: ["media", "traffic", "volume", "wifi", "bluetooth", "power_menu"]
+widgets:
+  bluetooth:
+    type: "yasb.custom.CustomWidget"
+    options:
+      label: "<span>\udb80\udcaf</span>"
+      class_name: "bluetooth-widget"
+      callbacks:
+        on_left: "exec cmd.exe /c start ms-settings:bluetooth"
+        on_right: "exec cmd.exe /c start ms-settings:bluetooth"
+  wifi:
+    type: "yasb.wifi.WifiWidget"
+    options:
+      label: "<span>{wifi_icon}</span>"
+      label_alt: "{wifi_name} {wifi_strength}%"
+      update_interval: 5000
+      callbacks:
+        on_left: "toggle_menu"
+        on_right: "exec cmd.exe /c start ms-settings:network"
+      ethernet_label: "<span>{wifi_icon}</span>"
+      ethernet_label_alt: "<span>{wifi_icon}</span>{ip_addr}"
+      ethernet_icon: "\ueba9"
+      get_exact_wifi_strength: false
+      wifi_icons: [
+          "\udb82\udd2e", # Icon for 0% strength
+          "\udb82\udd1f", # Icon for 1-24% strength
+          "\udb82\udd22", # Icon for 25-49% strength
+          "\udb82\udd25", # Icon for 50-74% strength
+          "\udb82\udd28", # Icon for 75-100% strength
+        ]
+      label_shadow:
+        enabled: true
+        color: "black"
+        radius: 3
+        offset: [1, 1]
+      menu_config:
+        blur: true
+        round_corners: true
+        round_corners_type: "normal"
+        border_color: "System"
+        alignment: "right"
+        direction: "down"
+        offset_top: 6
+        offset_left: 0
+        wifi_icons_secured: ["\ue670", "\ue671", "\ue672", "\ue673"]
+        wifi_icons_unsecured: ["\uec3c", "\uec3d", "\uec3e", "\uec3f"]
+  media:
+    type: "yasb.media.MediaWidget"
+    options:
+      label: "{title} - {artist}"
+      label_alt: "{title}"
+      max_field_size:
+        label: 20
+        label_alt: 30
+      show_thumbnail: true
+      controls_hide: true
+      callbacks:
+        on_left: "toggle_media_menu"
+      controls_only: false
+      controls_left: true
+      hide_empty: true
+      thumbnail_alpha: 80
+      thumbnail_padding: 8
+      thumbnail_corner_radius: 16
+      icons:
+        prev_track: "\ue892"
+        next_track: "\ue893"
+        play: "\ue768"
+        pause: "\ue769"
+    media_menu:
+      blur: true
+      round_corners: true
+      alignment: "right"
+      direction: "down"
+      offset_top: 6
+      thumbnail_corner_radius: 12
+      thumbnail_size: 90
+      show_source: true
+  home:
+    type: "yasb.home.HomeWidget"
+    options:
+      label: "<span>\uf015</span>"
+      menu_list:
+        - { title: "User Home", path: "C:/" }
+        - { title: "Download", path: "D:\\download" }
+        - { title: "Documents", path: "D:\\text" }
+        - { title: "Pictures", path: "D:\\photo" }
+        - { title: "Music", path: "D:\\music" }
+        - { title: "Videos", path: "D:\\Videos" }
+        - { title: "Desktop", path: "D:\\desktop" }
+      system_menu: true
+      power_menu: false
+      blur: true
+      border_color: "None"
+      container_padding:
+        top: 0
+        left: 0
+        bottom: 0
+        right: 0
+  clock:
+    type: "yasb.clock.ClockWidget"
+    options:
+      label: "{%a, %d %b %H:%M}"
+      label_alt: "{%A, %d %B %Y %H:%M:%S}"
+      timezones: []
+      calendar:
+        alignment: "center"
+        offset_top: 6
+  komorebi_workspaces:
+    type: "komorebi.workspaces.WorkspaceWidget"
+    options:
+      label_offline: "\u23fc Offline"
+      label_workspace_btn: "\udb81\udc3d"
+      label_workspace_active_btn: ""
+      label_workspace_populated_btn: "\udb81\udc3e"
+      label_default_name: "{index}"
+      label_zero_index: false
+      hide_empty_workspaces: false
+      hide_if_offline: true
+      animation: true
+  komorebi_active_layout:
+    type: "komorebi.active_layout.ActiveLayoutWidget"
+    options:
+      hide_if_offline: true
+      label: "{icon}"
+      layouts:
+        [
+          "bsp",
+          "columns",
+          "grid",
+          "vertical_stack",
+          "right_main_vertical_stack",
+        ]
+      layout_icons:
+        bsp: "BSP"
+        columns: "COL"
+        grid: "GRI"
+        vertical_stack: "VSK"
+        right_main_vertical_stack: "RSK"
+        monocle: "MONOCLE"
+        maximised: "MAX"
+        floating: "FLOATING"
+        paused: "PAUSED"
+      callbacks:
+        on_left: "next_layout"
+        on_middle: "toggle_monocle"
+        on_right: "prev_layout"
+  volume:
+    type: "yasb.volume.VolumeWidget"
+    options:
+      label: "<span>{icon}</span> {level}"
+      label_alt: "{volume}"
+      volume_icons:
+        - "\ueee8"
+        - "\uf026"
+        - "\uf027"
+        - "\uf027"
+        - "\uf028"
+      callbacks:
+        on_right: "exec cmd.exe /c start ms-settings:sound"
+  power_menu:
+    type: "yasb.power_menu.PowerMenuWidget"
+    options:
+      label: "\uf011"
+      uptime: True
+      blur: False
+      blur_background: True
+      animation_duration: 200
+      button_row: 4
+      buttons:
+        lock: ["\uf023", "Lock Screen"]
+        shutdown: ["\uf011", "Shut Down"]
+        restart: ["\uead2", "Restart"]
+        signout: ["\udb80\udf43", "Sign out"]
+        cancel: ["", "Cancel"]
+  apps:
+    type: "yasb.applications.ApplicationsWidget"
+    options:
+      label: "{data}"
+      app_list:
+        - { icon: "\uf0a2", launch: "notification_center" }
+        - { icon: "\uf489", launch: "wt" }
+        - { icon: "\uf282", launch: "cmd /c start msedge" }
+        - {
+            icon: "\uf135",
+            launch: "D:/apps/flclash/FlClash-0.8.92-windows-amd64/FlClash.exe",
+          }
+        - {
+            icon: "\uf001",
+            launch: "D:/apps/harmonoid/harmonoid-windows-x64-exe/harmonoid-windows-x64-exe/harmonoid.exe",
+          }
+  taskbar:
+    type: "yasb.taskbar.TaskbarWidget"
+    options:
+      animation:
+        enabled: true
+      icon_size: 16
+      ignore_apps:
+        processes: []
+        titles: []
+        classes: []
+  active_window:
+    type: "yasb.active_window.ActiveWindowWidget"
+    options:
+      label: "{win[title]}"
+      label_alt: "{win[class_name]}"
+      max_length: 13
+      callbacks:
+        on_left: "toggle_label"
+  traffic:
+    type: "yasb.traffic.TrafficWidget"
+    options:
+      label: "↓{download_speed} ↑{upload_speed}"
+      label_alt: "↓{download_speed} ↑{upload_speed}"
+      update_interval: 1000
+      speed_unit: "bytes"
+      hide_decimal: false
+  app_menu:
+    type: "yasb.custom.CustomWidget"
+    options:
+      label: "<span>\udb80\udf28</span>"
+      class_name: "app-menu-widget"
+      callbacks:
+        on_left: "exec explorer.exe shell:::{3080F90E-D7AD-11D9-BD98-0000947B0257}"
+  hardware-grouper:
+    type: "yasb.grouper.GrouperWidget"
+    options:
+      class_name: "hardware-grouper"
+      widgets: ["cpu", "memory", "gpu"]
+      collapse_options:
+        enabled: true
+        expanded_label: "\uf054"
+        collapsed_label: "\uf053"
+        label_position: "right"
+  cpu:
+    type: "yasb.cpu.CpuWidget"
+    options:
+      label: "<span>\uf4bc</span>CPU: {info[percent][total]}%"
+      label_alt: "<span>\uf4bc</span> {info[percent][total]}%"
+      update_interval: 15000
+      hide_decimal: true
+      callbacks:
+        on_left: "do_nothing"
+  memory:
+    type: "yasb.memory.MemoryWidget"
+    options:
+      label: "<span>\uefc5</span>RAM: {virtual_mem_percent}%"
+      label_alt: "<span>\uefc5</span> {virtual_mem_percent}%"
+      update_interval: 15000
+      hide_decimal: true
+      callbacks:
+        on_left: "do_nothing"
+  gpu:
+    type: "yasb.gpu.GpuWidget"
+    options:
+      label: "<span>\uf2db</span>GPU: {info[utilization]}%"
+      label_alt: "<span>\uf2db</span> {info[utilization]}%"
+      update_interval: 15000
+      hide_decimal: true
+      callbacks:
+        on_left: "do_nothing"
+  wallpapers:
+    type: "yasb.wallpapers.WallpapersWidget"
+    options:
+      label: "<span>\uf03e</span>"
+      image_path: "D:\\photo\\Wallpaper"
+      tooltip: false
+      gallery:
+        enabled: true
+        blur: true
+        image_width: 480
+        image_per_page: 3
+        orientation: "landscape"
+        show_buttons: true
+        image_spacing: 24
+        lazy_load: true
+        lazy_load_fadein: 1000
+        image_corner_radius: 4
+      callbacks:
+        on_left: "toggle_gallery"
+        on_middle: "do_nothing"
+        on_right: "do_nothing"
+      engine:
+        enabled: true
+        animation: "circle" # circle/slide_top/diamond/split
+      keybindings:
+        - keys: "ctrl+alt+w"
+          action: "toggle_gallery"
+          screen: "primary" # active/cursor/primary
+  quick_launch:
+    type: "yasb.quick_launch.QuickLaunchWidget"
+    options:
+      label: "<span>\uf002</span>"
+      search_placeholder: "Search"
+      max_results: 25
+      show_icons: true
+      icon_size: 24
+      providers:
+        apps:
+          enabled: true
+          prefix: "*"
+          show_recent: true
+          max_recent: 5
+          show_description: false
+        bookmarks:
+          enabled: true
+          prefix: "*"
+          browser: "edge"
+          profile: "default"
+        calculator:
+          enabled: true
+          prefix: "="
+        clipboard_history:
+          enabled: true
+          prefix: "#"
+        web_search:
+          enabled: true
+          prefix: "?"
+          engine: "bing"
+          remove_engines:
+            - "brave"
+            - "duckduckgo"
+            - "wikipedia"
+            - "reddit"
+            - "stackoverflow"
+            - "x"
+        settings:
+          enabled: true
+          prefix: "!"
+        file_search:
+          enabled: true
+          prefix: "/"
+          backend: "index"
+          show_path: true
+        emoji:
+          enabled: true
+          prefix: ";"
+        color:
+          enabled: true
+          prefix: ":"
+        snippets:
+          enabled: false
+      popup:
+        width: 720
+        height: 480
+        blur: true
+        round_corners: true
+      callbacks:
+        on_left: "toggle_quick_launch"
+      keybindings:
+        - keys: "alt+enter"
+          action: "toggle_quick_launch"
+  battery:
+    type: "yasb.battery.BatteryWidget"
+    options:
+      label: "{icon} {percent}%"
+      label_alt: "{icon} {percent}% | time: {time_remaining}"
+      charging_options:
+        icon_format: "{charging_icon}"
+      status_icons:
+        icon_charging: "\udb80\udc84"
+        icon_critical: "\udb80\udc7a"
+        icon_low: "\udb80\udc7b"
+        icon_medium: "\udb80\udc7e"
+        icon_high: "\udb80\udc80"
+        icon_full: "\udb80\udc79"
+      status_thresholds:
+        critical: 10
+        low: 45
+        medium: 75
+        high: 85
+        full: 100

@@ -159,7 +159,7 @@
     --mutedBG: #3f3f42;
     --border: #3f3f42;
     --redFlash: #e5e7eb;
-    --subtext: #e5e7eb;
+    --subtext: #e5e7eb; */
 
   /* MonochromeAccentLight*/
   /* --background: #e5e7eb;
@@ -366,7 +366,7 @@
   padding: 10px 48px 10px 16px;
   font-family: var(--system-font);
   font-weight: var(--fontWeight);
-  margin-top: 3px;
+  margin-top: 0;
 }
 .home-menu .menu-item:hover {
   background-color: var(--hover);
@@ -379,11 +379,11 @@
 }
 .home-menu .separator {
   height: 1px;
-  min-width: 1px;
+  min-height: 1px;
   max-height: 1px;
   background-color: var(--border);
   border: none;
-  margin: 0;
+  margin: 2;
 }
 
 /* Clock */
@@ -671,7 +671,7 @@
   background-color: var(--background2);
   /* border: 1px solid var(--border); */
   color: var(--background2);
-  border-radius: var(--border-radius2);
+  border-radius: var(--border-radius);
 }
 .power-menu-compact .button.hover {
   background-color: var(--accent);
@@ -1818,17 +1818,7 @@ which is 16 pixels same as the other sections. */
   qproperty-fillbrush: var(--accent);
 }
 
-
-
-
-
-
-
-
-
 /*test port */
-
-
 
 /*traffic */
 .traffic-menu {
@@ -1957,8 +1947,6 @@ which is 16 pixels same as the other sections. */
     background-color: rgba(243, 139, 168, 0.1);
     color: #f38ba8;
 }
-
-
 
 /*wifi */
 .wifi-menu {

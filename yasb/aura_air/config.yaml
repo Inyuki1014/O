@@ -8,7 +8,7 @@ update_check: true
 bars:
   primary-bar:
     enabled: true
-    style: "adaptive" #style_adaptive_exclude: ["wallpapers", "systray"]
+    style: "adaptive" # style_adaptive_exclude: ["wallpapers", "systray"]
     screens:
       - "*"
     class_name: yasb-bar
@@ -41,6 +41,8 @@ bars:
         - komorebi_workspaces
         - lines
         - quick_launch
+        - systray
+        - lines
         - active_window
       center:
         - clock
@@ -51,8 +53,6 @@ bars:
         #- traffic
       right:
         - systeminfo-grouper
-        - lines
-        - systray
         - lines
         - wallpapers
         - lines
@@ -82,7 +82,7 @@ widgets:
           path: D:\music
         - title: Desktop
           path: D:\desktop
-      system_menu: false
+      system_menu: true
       power_menu: false
       blur: false
       round_corners: true
@@ -115,11 +115,11 @@ widgets:
       label_alt: "{level}"
       tooltip: true
       icons:
-        "muted": "\uf026" #muted
-        "10": "\uf026" #0-10%
-        "30": "\uf026" #11-30%
-        "60": "\uf026" #31-60%
-        "100": "\uf026" #61-100%
+        "muted": "\uf026" # muted
+        "10": "\uf026" # 0-10%
+        "30": "\uf026" # 11-30%
+        "60": "\uf026" # 31-60%
+        "100": "\uf026" # 61-100%
       callbacks:
         on_left: toggle_volume_menu
         on_right: toggle_mute
@@ -220,10 +220,10 @@ widgets:
       label: "{layout_name}"
       layouts: ["bsp", "columns", "rows", "grid"]
       layout_icons:
-        bsp: "\uebeb"
-        columns: "\uebf7"
-        rows: "\uec01"
-        grid: "\udb81\udf58"
+        bsp: "\udb83\ude6b"
+        columns: "\udb81\udd6d"
+        rows: "\udb81\udd71"
+        grid: "\udb81\udd70"
         scrolling: "\uebf7"
         monocle: "\uf06f"
         maximized: "\uf06f"
@@ -244,15 +244,18 @@ widgets:
         offset_top: 6
         offset_left: 0
         show_layout_icons: true
+      keybindings:
+        - keys: "ctrl+alt+n"
+          action: "next_layout"
   systray:
     type: "yasb.systray.SystrayWidget"
     options:
       class_name: "systray"
       label_collapsed: "\uf107"
       label_expanded: "\uf106"
-      label_position: "left" #"left","right"
-      icon_size: 16 #between 8 and 64
-      pin_click_modifier: "alt" #"ctrl","alt","shift"
+      label_position: "left" # "left","right"
+      icon_size: 16 # between 8 and 64
+      pin_click_modifier: "alt" # "ctrl","alt","shift"
       show_unpinned: true
       show_unpinned_button: true
       show_battery: false
@@ -279,12 +282,12 @@ widgets:
       image_path: "D:\\photo\\Wallpaper"
       engine:
         enabled: true
-        animation: "diamond" #circle/slide_top/diamond/split
+        animation: "diamond" # circle/slide_top/diamond/split
       gallery:
         image_width: 520
         image_corner_radius: 6
-        type: "strip" #default/magnified/strip/slide
-        orientation: "portrait" #landscape/portrait
+        type: "strip" # default/magnified/strip/slide
+        orientation: "portrait" # landscape/portrait
         accent_color: "auto"
       callbacks:
         on_left: "toggle_gallery"
@@ -293,7 +296,7 @@ widgets:
       keybindings:
         - keys: "ctrl+alt+w"
           action: "toggle_gallery"
-          screen: "primary" #active/cursor/primary
+          screen: "primary" # active/cursor/primary
   language:
     type: "yasb.language.LanguageWidget"
     options:
@@ -337,6 +340,40 @@ widgets:
         - keys: "alt+enter"
           action: "toggle_quick_launch"
           screen: "primary"
+      providers:
+        calculator:
+          enabled: true
+          prefix: "="
+        web_search:
+          enabled: true
+          prefix: "?"
+          engine: "bing"
+          remove_engines:
+            - "brave"
+            - "duckduckgo"
+            - "x"
+            - "reddit"
+            - "stackoverflow"
+            #- "google"
+            #- "wikipedia"
+            #- "youtube"
+            #- "github"
+        clipboard_history:
+          enabled: true
+          prefix: "#"
+        file_search:
+          enabled: true
+          prefix: "/"
+          show_path: true
+          backend: "index"
+        settings:
+          enabled: true
+          prefix: "!"
+        bookmarks:
+          enabled: true
+          prefix: "@"
+          browser: "edge" # "chrome","barve"
+          profile: "Profile 1"
   control_center:
     type: "yasb.control_center.ControlCenterWidget"
     options:
@@ -461,7 +498,7 @@ widgets:
       scrolling_label:
         enabled: true
         update_interval_ms: 33
-        style: "left" #"left","right","bounce","bounce-ease"
+        style: "left" # "left","right","bounce","bounce-ease"
         separator: " | "
         label_padding: 0
         always_scroll: true
@@ -471,7 +508,7 @@ widgets:
         ease_min: 0.5
       progress_bar:
         enabled: false # Whether to enable the progress bar on the widget.
-        alignment: "center" #"top","bottom","center".
+        alignment: "center" # "top","bottom","center".
   audio_visualizer:
     type: "yasb.audio_visualizer.AudioVisualizerWidget"
     options:
@@ -601,7 +638,7 @@ widgets:
       callbacks:
         on_left: "do_nothing"
 
-  #test port
+  # test port
 
   recycle_bin:
     type: "yasb.recycle_bin.RecycleBinWidget"

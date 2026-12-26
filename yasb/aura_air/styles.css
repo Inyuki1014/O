@@ -54,16 +54,16 @@
     --subtext: #a5adcb; */
 
   /* Catppuccin Mocha */
-   --background: #1e1e2e;
-    --background2: #313244;
-    --accent: #9399b2;
-    --text: #cdd6f4;
-    --accentText: #313244;
-    --hover: #45475a;
-    --mutedBG: #181825;
-    --border: #313244;
-    --redFlash: #f38ba8;
-    --subtext: #a6adc8; */
+  --background: #1e1e2e;
+  --background2: #313244;
+  --accent: #9399b2;
+  --text: #cdd6f4;
+  --accentText: #313244;
+  --hover: #45475a;
+  --mutedBG: #181825;
+  --border: #313244;
+  --redFlash: #f38ba8;
+  --subtext: #a6adc8;
 
   /* Gruvbox Material Dark Soft */
   /*--background: #32302F;
@@ -383,7 +383,7 @@
   max-height: 1px;
   background-color: var(--border);
   border: none;
-  margin: 2;
+  margin: 2px 0;
 }
 
 /* Clock */
@@ -610,7 +610,7 @@
   border: 1px solid var(--border);
 }
 .power-menu-compact .profile-info {
-  padding: 24px 14 24px 0;
+  padding: 24px 14px 24px 0;
 }
 .power-menu-compact .profile-info .profile-username {
   font-size: var(--iconSize);
@@ -1228,7 +1228,7 @@ Example: "Windows Media" becomes "windows-media" */
   background: #2167d8;
   border-radius: 6px;
   color: var(--text);
-  padding: -2px 8px 0px 8px;
+  padding: 0px 8px 0px 8px;
   margin-top: 2px;
   margin-right: 4px;
   font-size: 13px;
@@ -1822,269 +1822,497 @@ which is 16 pixels same as the other sections. */
 
 /*traffic */
 .traffic-menu {
-    background-color: rgba(24, 25, 27, 0.85);
-    min-width: 280px;
+  background-color: rgba(24, 25, 27, 0.85);
+  min-width: 280px;
 }
 .traffic-menu .header {
-    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
-    background-color: rgba(24, 25, 27, 0.8);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  background-color: rgba(24, 25, 27, 0.8);
 }
 .traffic-menu .header .title {
-    padding: 8px;
-    font-size: 16px;
-    font-weight: 600;
-    font-family: 'Segoe UI';
-    color: #ffffff
+  padding: 8px;
+  font-size: 16px;
+  font-weight: 600;
+  font-family: "Segoe UI";
+  color: #ffffff;
 }
 .traffic-menu .header .reset-button {
-    font-size: 11px;
-    padding: 4px 8px;
-    margin-right: 8px;
-    font-family: 'Segoe UI';
-    border-radius: 4px;
-    font-weight: 600;
-    background-color: transparent;
-    border: none;
+  font-size: 11px;
+  padding: 4px 8px;
+  margin-right: 8px;
+  font-family: "Segoe UI";
+  border-radius: 4px;
+  font-weight: 600;
+  background-color: transparent;
+  border: none;
 }
 .traffic-menu .reset-button:hover {
-    color: #ffffff;
-    background-color: rgba(255, 255, 255, 0.05);
-    border: 1px solid rgba(255, 255, 255, 0.1);
+  color: #ffffff;
+  background-color: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.1);
 }
 .traffic-menu .reset-button:pressed {
-    color: #ffffff;
-    background-color: rgba(255, 255, 255, 0.1);
-    border: 1px solid rgba(255, 255, 255, 0.2);
+  color: #ffffff;
+  background-color: rgba(255, 255, 255, 0.1);
+  border: 1px solid rgba(255, 255, 255, 0.2);
 }
 /* Speed column styles */
 .traffic-menu .download-speed,
 .traffic-menu .upload-speed {
-    background-color: transparent;
-    padding: 4px 10px;
-    margin-right: 12px;
-    margin-left: 12px;
-    margin-top: 16px;
-    margin-bottom: 0;
-    border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+  background-color: transparent;
+  padding: 4px 10px;
+  margin-right: 12px;
+  margin-left: 12px;
+  margin-top: 16px;
+  margin-bottom: 0;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.2);
 }
 .traffic-menu .download-speed {
-    margin-left: 12px;
-    margin-right: 12px;
+  margin-left: 12px;
+  margin-right: 12px;
 }
 .traffic-menu .speed-separator {
-    max-width: 1px;
-    background-color: rgba(255, 255, 255, 0.2);
-    margin: 32px 0 16px 0;
+  max-width: 1px;
+  background-color: rgba(255, 255, 255, 0.2);
+  margin: 32px 0 16px 0;
 }
 .traffic-menu .upload-speed-value,
 .traffic-menu .download-speed-value {
-    font-size: 24px;
-    font-weight: 900;
-    font-family: 'Segoe UI';
-    color: #bcc2c5;
+  font-size: 24px;
+  font-weight: 900;
+  font-family: "Segoe UI";
+  color: #bcc2c5;
 }
 .traffic-menu .upload-speed-unit,
 .traffic-menu .download-speed-unit {
-    font-size: 13px;
-    font-family: 'Segoe UI';
-    font-weight: 600;
-    padding-top: 4px;
+  font-size: 13px;
+  font-family: "Segoe UI";
+  font-weight: 600;
+  padding-top: 4px;
 }
 .traffic-menu .upload-speed-placeholder,
 .traffic-menu .download-speed-placeholder {
-    color: #747474;
-    font-size: 11px;
-    font-family: 'Segoe UI';
-    padding: 0 0 4px 0;
+  color: #747474;
+  font-size: 11px;
+  font-family: "Segoe UI";
+  padding: 0 0 4px 0;
 }
 
 /* Section and data styles */
 .traffic-menu .section-title {
-    font-size: 12px;
-    font-weight: 600;
-    color: #7c8192;
-    margin-bottom: 4px;
-    font-family: 'Segoe UI';
+  font-size: 12px;
+  font-weight: 600;
+  color: #7c8192;
+  margin-bottom: 4px;
+  font-family: "Segoe UI";
 }
 .traffic-menu .session-section,
 .traffic-menu .today-section,
 .traffic-menu .alltime-section {
-    margin: 8px 8px 0 8px;
-    padding: 0 10px 10px 10px;
-    background-color: transparent;
-    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  margin: 8px 8px 0 8px;
+  padding: 0 10px 10px 10px;
+  background-color: transparent;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
 }
 .traffic-menu .data-text {
-    font-size: 13px;
-    color: #afb5cc;
-    padding: 2px 0;
-    font-family: 'Segoe UI';
-
+  font-size: 13px;
+  color: #afb5cc;
+  padding: 2px 0;
+  font-family: "Segoe UI";
 }
 .traffic-menu .data-value {
-    font-weight: 600;
-    font-size: 13px;
-    font-family: 'Segoe UI';
-    padding: 2px 0;
+  font-weight: 600;
+  font-size: 13px;
+  font-family: "Segoe UI";
+  padding: 2px 0;
 }
 
 /* Interface and Internet info styles */
 .traffic-menu .interface-info,
 .traffic-menu .internet-info {
-    font-size: 12px;
-    color: #6f7486;
-    padding: 8px 0;
-    font-family: 'Segoe UI';
+  font-size: 12px;
+  color: #6f7486;
+  padding: 8px 0;
+  font-family: "Segoe UI";
 }
 .traffic-menu .internet-info {
-    background-color: rgba(68, 68, 68, 0.1);
+  background-color: rgba(68, 68, 68, 0.1);
 }
 .traffic-menu .internet-info.connected {
-    background-color: rgba(166, 227, 161, 0.096);
-    color: #a6e3a1;
+  background-color: rgba(166, 227, 161, 0.096);
+  color: #a6e3a1;
 }
 .traffic-menu .internet-info.disconnected {
-    background-color: rgba(243, 139, 168, 0.1);
-    color: #f38ba8;
+  background-color: rgba(243, 139, 168, 0.1);
+  color: #f38ba8;
 }
 
 /*wifi */
 .wifi-menu {
-    font-family: 'Segoe UI';
-    background-color: rgba(17, 17, 27, 0.4);
-    max-height: 350px;
-    min-height: 375px;
-    min-width: 375px;
+  font-family: "Segoe UI";
+  background-color: rgba(17, 17, 27, 0.4);
+  max-height: 350px;
+  min-height: 375px;
+  min-width: 375px;
 }
 
 .wifi-menu .progress-bar {
-    max-height: 2px;
-    color: #4cc2ff;
+  max-height: 2px;
+  color: #4cc2ff;
 }
 
 .wifi-menu .header {
-    font-family: 'Segoe UI';
-    font-size: 14px;
-    font-weight: 600;
-    margin-bottom: 2px;
-    padding: 12px;
-    background-color: rgba(17, 17, 27, 0.6);
-    color: white;
-    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  font-family: "Segoe UI";
+  font-size: 14px;
+  font-weight: 600;
+  margin-bottom: 2px;
+  padding: 12px;
+  background-color: rgba(17, 17, 27, 0.6);
+  color: white;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
 }
 
 .wifi-menu .error-message {
-    font-family: 'Segoe UI';
-    font-size: 14px;
-    font-weight: 600;
-    margin-bottom: 2px;
-    padding: 12px;
-    background-color: red;
-    color: white;
-    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  font-family: "Segoe UI";
+  font-size: 14px;
+  font-weight: 600;
+  margin-bottom: 2px;
+  padding: 12px;
+  background-color: red;
+  color: white;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
 }
 
 .wifi-menu .wifi-list {
-    background-color: rgba(17, 17, 27, 0.8);
-    margin-right: 3px;
+  background-color: rgba(17, 17, 27, 0.8);
+  margin-right: 3px;
 }
 
 .wifi-menu .wifi-item {
-    min-height: 35px;
-    padding: 2px 12px;
-    margin: 2px 4px;
+  min-height: 35px;
+  padding: 2px 12px;
+  margin: 2px 4px;
 }
 
 .wifi-menu .wifi-item:hover {
-    background-color: rgba(255, 255, 255, 0.05);
-    border-radius: 6px;
+  background-color: rgba(255, 255, 255, 0.05);
+  border-radius: 6px;
 }
 
-.wifi-menu .wifi-item[active=true] {
-    background-color: rgba(255, 255, 255, 0.15);
-    font-size: 14px;
-    border-radius: 6px;
-    min-height: 80px;
+.wifi-menu .wifi-item[active="true"] {
+  background-color: rgba(255, 255, 255, 0.15);
+  font-size: 14px;
+  border-radius: 6px;
+  min-height: 80px;
 }
 
 .wifi-menu .wifi-item .icon {
-    font-family: 'Segoe Fluent Icons';
-    font-size: 26px;
-    margin-right: 10px;
+  font-family: "Segoe Fluent Icons";
+  font-size: 26px;
+  margin-right: 10px;
 }
 
 .wifi-menu .wifi-item .name {
-    font-family: 'Segoe UI';
-    font-size: 14px;
-    margin-right: 10px;
+  font-family: "Segoe UI";
+  font-size: 14px;
+  margin-right: 10px;
 }
 
 .wifi-menu .wifi-item .password {
-    font-family: 'Segoe UI';
-    background-color: transparent;
-    font-size: 14px;
+  font-family: "Segoe UI";
+  background-color: transparent;
+  font-size: 14px;
 }
 
 .wifi-menu .wifi-item .status {
-    font-family: 'Segoe UI';
-    font-size: 14px;
+  font-family: "Segoe UI";
+  font-size: 14px;
 }
 
 .wifi-menu .wifi-item .strength {
-    font-family: 'Segoe UI';
-    font-size: 14px;
+  font-family: "Segoe UI";
+  font-size: 14px;
 }
 
 .wifi-menu .wifi-item .controls-container {
-    padding-top: 8px;
+  padding-top: 8px;
 }
 
 .wifi-menu .wifi-item .connect {
-    background-color: rgba(255, 255, 255, 0.15);
-    padding: 4px 30px;
-    border-radius: 4px;
-    border: none;
-    font-size: 14px;
+  background-color: rgba(255, 255, 255, 0.15);
+  padding: 4px 30px;
+  border-radius: 4px;
+  border: none;
+  font-size: 14px;
 }
 
 .wifi-menu .wifi-item .connect:hover {
-    background-color: rgba(255, 255, 255, 0.2);
+  background-color: rgba(255, 255, 255, 0.2);
 }
 
 .wifi-menu .wifi-item .connect:pressed {
-    background-color: rgba(255, 255, 255, 0.3);
+  background-color: rgba(255, 255, 255, 0.3);
 }
 
 .wifi-menu .footer {
-    font-size: 12px;
-    font-weight: 600;
-    padding: 12px;
-    margin-top: 2px;
-    color: #9399b2;
-    background-color: rgba(17, 17, 27, 0.6);
-    border-top: 1px solid rgba(255, 255, 255, 0.1);
+  font-size: 12px;
+  font-weight: 600;
+  padding: 12px;
+  margin-top: 2px;
+  color: #9399b2;
+  background-color: rgba(17, 17, 27, 0.6);
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
 }
 
 .wifi-menu .footer .settings-button {
-    font-family: 'Segoe UI';
-    background-color: transparent;
-    border: none;
-    padding: 0 2px;
-    min-width: 26px;
-    min-height: 26px;
-    color: #fff;
+  font-family: "Segoe UI";
+  background-color: transparent;
+  border: none;
+  padding: 0 2px;
+  min-width: 26px;
+  min-height: 26px;
+  color: #fff;
 }
 
 .wifi-menu .footer .refresh-icon {
-    font-family: 'Segoe Fluent Icons';
-    background-color: transparent;
-    border: none;
-    min-width: 26px;
-    min-height: 26px;
-    color: #fff;
+  font-family: "Segoe Fluent Icons";
+  background-color: transparent;
+  border: none;
+  min-width: 26px;
+  min-height: 26px;
+  color: #fff;
 }
 
 .wifi-menu .footer .refresh-icon:hover {
-    background-color: rgba(255, 255, 255, 0.1);
-    border-radius: 4px;
+  background-color: rgba(255, 255, 255, 0.1);
+  border-radius: 4px;
+}
+
+/*bluetooth*/
+.bluetooth-widget .icon.bt-off,
+.bluetooth-widget .label.bt-off {
+  color: #888;
+}
+.bluetooth-widget .icon.bt-on,
+.bluetooth-widget .label.bt-on {
+  color: #4cc2ff;
+}
+.bluetooth-widget .icon.bt-connected,
+.bluetooth-widget .label.bt-connected {
+  color: #00c800;
+}
+.bluetooth-menu {
+  background: rgba(28, 28, 28, 0.6);
+  min-width: 360px;
+  min-height: 480px;
+}
+.bluetooth-menu .header {
+  padding: 12px;
+  background-color: rgba(0, 0, 0, 0.2);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+.bluetooth-menu .header .title {
+  font-size: 14px;
+  font-weight: 600;
+  color: white;
+}
+.bluetooth-menu .header .power-button {
+  background-color: rgba(255, 255, 255, 0.12);
+  border: none;
+  border-radius: 4px;
+  color: #fff;
+  font-size: 11px;
+  font-weight: 600;
+  padding: 4px 14px;
+  margin-left: 8px;
+}
+.bluetooth-menu .header .power-button:checked {
+  background-color: #4cc2ff;
+  color: #000;
+}
+.bluetooth-menu .progress-bar {
+  min-height: 2px;
+  max-height: 2px;
+  color: #4cc2ff;
+}
+.bluetooth-menu .bluetooth-list {
+  background-color: transparent;
+}
+.bluetooth-menu .section {
+  background-color: transparent;
+}
+.bluetooth-menu .section-title {
+  font-size: 12px;
+  font-weight: 600;
+  padding: 10px 12px 4px;
+  color: rgba(255, 255, 255, 0.6);
+}
+.bluetooth-menu .error-message {
+  font-size: 12px;
+  font-weight: 600;
+  padding: 6px 0;
+  background-color: #92242d;
+  color: #e7bfc2;
+}
+.bluetooth-menu .bluetooth-item {
+  min-height: 44px;
+  padding: 6px 12px;
+  margin: 2px 4px;
+  border-radius: 6px;
+}
+.bluetooth-menu .bluetooth-item:hover {
+  background-color: rgba(255, 255, 255, 0.05);
+}
+.bluetooth-menu .bluetooth-item.active {
+  background-color: rgba(255, 255, 255, 0.1);
+  border-radius: 6px;
+}
+.bluetooth-menu .bluetooth-item .icon {
+  font-family: "Segoe Fluent Icons";
+  font-size: 18px;
+  margin-right: 12px;
+  min-width: 28px;
+  font-weight: 400;
+}
+.bluetooth-menu .bluetooth-item .name {
+  font-size: 14px;
+  font-weight: 600;
+}
+.bluetooth-menu .bluetooth-item .status {
+  font-size: 12px;
+  color: rgba(255, 255, 255, 0.6);
+  font-weight: 600;
+}
+.bluetooth-menu .bluetooth-item .battery {
+  font-size: 13px;
+  font-weight: 600;
+  padding-right: 6px;
+}
+.bluetooth-menu .bluetooth-item .battery-icon {
+  font-size: 18px;
+  font-weight: 400;
+  font-family: "Segoe Fluent Icons";
+}
+.bluetooth-menu .bluetooth-item .controls-container {
+  padding-top: 8px;
+  padding-bottom: 8px;
+}
+.bluetooth-menu .bluetooth-item .connect {
+  background-color: rgba(255, 255, 255, 0.15);
+  padding: 4px 12px;
+  border-radius: 4px;
+  border: none;
+  font-size: 12px;
+  font-weight: 600;
+}
+.bluetooth-menu .bluetooth-item .connect:hover {
+  background-color: rgba(255, 255, 255, 0.22);
+}
+.bluetooth-menu .footer {
+  padding: 8px 12px;
+  background-color: rgba(0, 0, 0, 0.2);
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
+.bluetooth-menu .footer .settings-button {
+  background-color: transparent;
+  border: none;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+}
+.bluetooth-menu .footer .scan-icon {
+  font-family: "Segoe Fluent Icons";
+  background-color: transparent;
+  border: none;
+  font-weight: 400;
+  min-width: 28px;
+  min-height: 28px;
+  color: #fff;
+  border-radius: 4px;
+}
+.bluetooth-menu .footer .scan-icon:hover {
+  background-color: rgba(255, 255, 255, 0.1);
+}
+
+/*gpu*/
+.gpu-popup {
+  background-color: rgba(28, 28, 28, 0.7);
+  min-width: 400px;
+}
+
+.gpu-popup .header {
+  background: transparent;
+  padding: 12px 16px;
+}
+.gpu-popup .header .text {
+  font-size: 16px;
+  font-family: "Segoe UI";
+  color: rgb(255, 255, 255);
+}
+.gpu-popup .header .pin-btn {
+  font-size: 14px;
+  background: transparent;
+  font-family: "Segoe Fluent Icons";
+  border: none;
+  padding: 6px;
+  color: rgba(255, 255, 255, 0.6);
+}
+.gpu-popup .header .pin-btn:hover {
+  color: rgba(255, 255, 255, 0.6);
+}
+.gpu-popup .header .pin-btn.pinned {
+  color: #ffffff;
+}
+/* Graph area */
+.gpu-popup .graph-container {
+  background: transparent;
+  min-height: 64px;
+}
+.gpu-popup .gpu-graph {
+  color: #0f6bff; /* set the graph line/fill color */
+}
+.gpu-popup .gpu-graph-grid {
+  color: rgba(255, 255, 255, 0.05); /* set the grid line color */
+}
+.gpu-popup .gpu-temp-graph {
+  color: #ff6b35; /* orange for temperature */
+}
+.gpu-popup .gpu-temp-graph-grid {
+  color: rgba(255, 255, 255, 0.05); /* set the grid line color */
+}
+.gpu-popup .graph-title {
+  font-size: 12px;
+  color: rgba(255, 255, 255, 0.5);
+  font-family: "Segoe UI";
+  padding: 0px 0px 4px 14px;
+  margin-top: 12px; /* Add top margin to separate from 2nd graph */
+}
+.gpu-popup .graph-title.first {
+  margin-top: 0px; /* Remove top margin for the first graph title */
+}
+/* Stats grid */
+.gpu-popup .stats {
+  background: transparent;
+  padding: 16px;
+}
+.gpu-popup .stats .stat-item {
+  background-color: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(255, 255, 255, 0.04);
+  border-radius: 8px;
+  padding: 8px 12px;
+  margin: 8px;
+}
+.gpu-popup .stats .stat-label {
+  font-size: 13px;
+  color: rgba(255, 255, 255, 0.65);
+  font-family: "Segoe UI";
+  font-weight: 400;
+  padding: 6px 4px 2px 4px;
+}
+.gpu-popup .stats .stat-value {
+  font-size: 20px;
+  font-weight: 700;
+  color: #ffffff;
+  font-family: "Segoe UI";
+  padding: 0 4px 12px 4px;
 }

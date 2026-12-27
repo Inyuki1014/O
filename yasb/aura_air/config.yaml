@@ -11,10 +11,10 @@ bars:
     style: "adaptive" # style_adaptive_exclude: ["wallpapers", "systray"]
     screens:
       - "*"
-    class_name: yasb-bar
+    class_name: "yasb-bar"
     alignment:
-      position: top
-      align: center
+      position: "top"
+      align: "center"
     animation:
       enabled: true
       duration: 300
@@ -25,7 +25,7 @@ bars:
       always_on_top: false
       windows_app_bar: true
     dimensions:
-      width: 100%
+      width: "100%"
       height: 35
     padding:
       top: 0
@@ -49,8 +49,8 @@ bars:
         - audio_visualizer
         - media
         - power_menu
-        #- wifi
-        #- traffic
+        - wifi
+        - traffic
         #- bluetooth
       right:
         - systeminfo-grouper
@@ -64,7 +64,7 @@ bars:
         - control_center
 widgets:
   home:
-    type: yasb.home.HomeWidget
+    type: "yasb.home.HomeWidget"
     options:
       label: "<span>\uf015</span>"
       menu_list:
@@ -92,7 +92,7 @@ widgets:
       alignment: "left"
       offset_left: 0
   clock:
-    type: yasb.clock.ClockWidget
+    type: "yasb.clock.ClockWidget"
     options:
       label: "{%a, %d %b %H:%M}<span>{alarm}</span>"
       label_alt: "{%a, %d %b %H:%M}"
@@ -112,7 +112,7 @@ widgets:
         on_right: "do_nothing"
         on_middle: "do_nothing"
   volume:
-    type: yasb.volume.VolumeWidget
+    type: "yasb.volume.VolumeWidget"
     options:
       label: "<span>{icon}</span> {level}"
       label_alt: "{level}"
@@ -142,7 +142,7 @@ widgets:
         on_right: "toggle_mute"
         on_middle: "do_nothing"
   notifications:
-    type: yasb.notifications.NotificationsWidget
+    type: "yasb.notifications.NotificationsWidget"
     options:
       label: "<span>\udb80\udc9e</span>"
       label_alt: "{count} notifications"
@@ -152,7 +152,7 @@ widgets:
         on_right: "do_nothing"
         on_middle: "do_nothing"
   power_menu:
-    type: yasb.power_menu.PowerMenuWidget
+    type: "yasb.power_menu.PowerMenuWidget"
     options:
       label: "<span>\udb80\udc09</span>"
       uptime: true
@@ -183,7 +183,7 @@ widgets:
           - ""
           - Cancel
   active_window:
-    type: yasb.active_window.ActiveWindowWidget
+    type: "yasb.active_window.ActiveWindowWidget"
     options:
       label: "{win[title]}"
       label_alt: "{win[title]}"
@@ -243,13 +243,13 @@ widgets:
         offset_top: 6
         offset_left: 0
         show_layout_icons: true
-      keybindings:
-        - keys: "ctrl+alt+n"
-          action: "next_layout"
       callbacks:
         on_left: "toggle_layout_menu"
         on_right: "next_layout"
         on_middle: "do_nothing"
+      keybindings:
+        - keys: "ctrl+alt+n"
+          action: "next_layout"
   systray:
     type: "yasb.systray.SystrayWidget"
     options:
@@ -292,14 +292,14 @@ widgets:
         type: "strip" # default/magnified/strip/slide
         orientation: "portrait" # landscape/portrait
         accent_color: "auto"
-      keybindings:
-        - keys: "ctrl+alt+w"
-          action: "toggle_gallery"
-          screen: "primary" # active/cursor/primary
       callbacks:
         on_left: "toggle_gallery"
         on_right: "change_wallpaper"
         on_middle: "do_nothing"
+      keybindings:
+        - keys: "ctrl+alt+w"
+          action: "toggle_gallery"
+          screen: "primary" # active/cursor/primary
   language:
     type: "yasb.language.LanguageWidget"
     options:
@@ -310,7 +310,7 @@ widgets:
         blur: false
         round_corners: true
         round_corners_type: "normal"
-        border_color: "system"
+        border_color: "System"
         alignment: "right"
         direction: "down"
         offset_top: 6
@@ -335,12 +335,8 @@ widgets:
         blur: false
         round_corners: true
         round_corners_type: "normal"
-        border_color: "system"
+        border_color: "System"
         dark_mode: true
-      keybindings:
-        - keys: "alt+enter"
-          action: "toggle_quick_launch"
-          screen: "primary"
       providers:
         calculator:
           enabled: true
@@ -376,6 +372,10 @@ widgets:
         on_left: "toggle_quick_launch"
         on_right: "do_nothing"
         on_middle: "do_nothing"
+      keybindings:
+        - keys: "alt+enter"
+          action: "toggle_quick_launch"
+          screen: "primary"
   control_center:
     type: "yasb.control_center.ControlCenterWidget"
     options:
@@ -480,7 +480,7 @@ widgets:
         blur: false
         round_corners: true
         round_corners_type: "normal"
-        border_color: "system"
+        border_color: "System"
         alignment: "center"
         direction: "down"
         offset_top: 6
@@ -516,7 +516,7 @@ widgets:
   audio_visualizer:
     type: "yasb.audio_visualizer.AudioVisualizerWidget"
     options:
-      style: bars
+      style: "bars"
       height: 12
       smoothness: 80
       sensitivity: 50
@@ -526,8 +526,8 @@ widgets:
       freq_max: 12000
       hide_idle: true
       hide_idle_after: 2000
-      channels: stereo
-      mono_option: average
+      channels: "stereo"
+      mono_option: "average"
       reverse: false
       mirror: false
       bars:
@@ -656,11 +656,11 @@ widgets:
       icons:
         bin_empty: "\udb82\ude7a"
         bin_filled: "\udb82\ude79"
+      show_confirmation: true
       callbacks:
         on_left: "open_bin"
         on_right: "toggle_label"
         on_middle: "empty_bin"
-      show_confirmation: true
   traffic:
     type: "yasb.traffic.TrafficWidget"
     options:
@@ -671,8 +671,8 @@ widgets:
         blur: false
         round_corners: true
         round_corners_type: "normal"
-        border_color: "system"
-        alignment: "left"
+        border_color: "System"
+        alignment: "center"
         direction: "down"
         offset_top: 6
         offset_left: 0
@@ -701,8 +701,8 @@ widgets:
         blur: false
         round_corners: true
         round_corners_type: "normal"
-        border_color: "System"
-        alignment: "left"
+        border_color: "None"
+        alignment: "center"
         direction: "down"
         offset_top: 6
         offset_left: 0
@@ -728,7 +728,6 @@ widgets:
         bluetooth_off: "\ue702"
         bluetooth_connected: "\ue702"
       device_aliases: []
-      keybindings: []
       menu_config:
         blur: false
         round_corners: true
@@ -778,6 +777,820 @@ widgets:
         on_left: "toggle_menu"
         on_middle: "do_nothing"
         on_right: "do_nothing"
+      keybindings: []
+  gpu:
+    type: "yasb.gpu.GpuWidget"
+    options:
+      label: "<span>\uf4bc</span> {info[utilization]}%"
+      label_alt: "<span>\uf4bc</span> {info[temp]}°C | {info[mem_used]} / {info[mem_total]}"
+      update_interval: 2000
+      gpu_thresholds:
+        low: 25
+        medium: 50
+        high: 90
+      histogram_icons:
+        - "\u2581" # 0%
+        - "\u2581" # 10%
+        - "\u2582" # 20%
+        - "\u2583" # 30%
+        - "\u2584" # 40%
+        - "\u2585" # 50%
+        - "\u2586" # 60%
+        - "\u2587" # 70%
+        - "\u2588" # 80%+
+      histogram_num_columns: 8
+      menu:
+        enabled: true
+        show_graph: true
+        show_graph_grid: true
+        graph_history_size: 60
+        round_corners: true
+        border_color: "None"
+        blur: false
+      callbacks:
+        on_left: "toggle_label"
+        on_right: "toggle_menu"
+        on_middle: "do_nothing"
+# yaml-language-server: $schema=https://raw.githubusercontent.com/amnweb/yasb/main/schema.json
+# For more information, visit https://github.com/amnweb/yasb/wiki
+watch_stylesheet: true
+watch_config: true
+system_colors: true
+debug: false
+update_check: true
+bars:
+  primary-bar:
+    enabled: true
+    style: "adaptive" # style_adaptive_exclude: ["wallpapers", "systray"]
+    screens:
+      - "*"
+    class_name: "yasb-bar"
+    alignment:
+      position: "top"
+      align: "center"
+    animation:
+      enabled: true
+      duration: 300
+    blur_effect:
+      enabled: false
+      round_corners: true
+    window_flags:
+      always_on_top: false
+      windows_app_bar: true
+    dimensions:
+      width: "100%"
+      height: 35
+    padding:
+      top: 0
+      left: 0
+      bottom: 0
+      right: 0
+    widgets:
+      left:
+        - home
+        - lines
+        - komorebi_active_layout
+        - lines
+        - komorebi_workspaces
+        - lines
+        - quick_launch
+        - systray
+        - lines
+        - active_window
+      center:
+        - clock
+        - audio_visualizer
+        - media
+        - power_menu
+        - wifi
+        - traffic
+        #- bluetooth
+      right:
+        - systeminfo-grouper
+        - lines
+        - wallpapers
+        - lines
+        - volume
+        - lines
+        - notifications
+        - language
+        - control_center
+widgets:
+  home:
+    type: "yasb.home.HomeWidget"
+    options:
+      label: "<span>\uf015</span>"
+      menu_list:
+        - title: User Home
+          path: "~"
+        - separator: true
+        - title: Download
+          path: D:\download
+        - title: Documents
+          path: D:\text
+        - title: Pictures
+          path: D:\photo
+        - title: Video
+          path: D:\video
+        - title: Music
+          path: D:\music
+        - title: Desktop
+          path: D:\desktop
+      system_menu: true
+      power_menu: false
+      blur: false
+      round_corners: true
+      round_corners_type: "normal"
+      border_color: "System"
+      alignment: "left"
+      offset_left: 0
+  clock:
+    type: "yasb.clock.ClockWidget"
+    options:
+      label: "{%a, %d %b %H:%M}<span>{alarm}</span>"
+      label_alt: "{%a, %d %b %H:%M}"
+      timezones: []
+      calendar:
+        blur: false
+        round_corners: true
+        alignment: "center"
+        direction: "down"
+        offset_left: 0
+        extended: false
+        show_years: true
+        show_holidays: true
+        show_week_numbers: true
+      callbacks:
+        on_left: "toggle_calendar"
+        on_right: "do_nothing"
+        on_middle: "do_nothing"
+  volume:
+    type: "yasb.volume.VolumeWidget"
+    options:
+      label: "<span>{icon}</span> {level}"
+      label_alt: "{level}"
+      tooltip: true
+      icons:
+        "muted": "\ueee8" # muted
+        "20": "\uf026" # 1-20%
+        "43": "\uf027" # 21-43%
+        "66": "\uf027" # 44-66%
+        "100": "\uf028" # 67-100%
+      audio_menu:
+        blur: false
+        round_corners: true
+        round_corners_type: "normal"
+        border_color: "System"
+        alignment: "right"
+        direction: "down"
+        show_apps: true
+        show_app_labels: true
+        show_app_icons: true
+        show_apps_expanded: false
+        app_icons:
+          toggle_down: "\uf107"
+          toggle_up: "\uf106"
+      callbacks:
+        on_left: "toggle_volume_menu"
+        on_right: "toggle_mute"
+        on_middle: "do_nothing"
+  notifications:
+    type: "yasb.notifications.NotificationsWidget"
+    options:
+      label: "<span>\udb80\udc9e</span>"
+      label_alt: "{count} notifications"
+      hide_empty: true
+      callbacks:
+        on_left: "toggle_notification"
+        on_right: "do_nothing"
+        on_middle: "do_nothing"
+  power_menu:
+    type: "yasb.power_menu.PowerMenuWidget"
+    options:
+      label: "<span>\udb80\udc09</span>"
+      uptime: true
+      show_user: true
+      menu_style: "popup"
+      popup:
+        blur: false
+        round_corners: true
+        round_corners_type: "normal"
+        border_color: "System"
+        alignment: "center"
+        offset_left: 0
+      profile_image_size: 64
+      buttons:
+        lock:
+          - "\uDB80\uDF41"
+          - Lock
+        signout:
+          - "\uDB80\uDF43"
+          - Sign out
+        restart:
+          - "\uDB81\uDC53"
+          - Restart
+        shutdown:
+          - "\uDB82\uDD06"
+          - Shut Down
+        cancel:
+          - ""
+          - Cancel
+  active_window:
+    type: "yasb.active_window.ActiveWindowWidget"
+    options:
+      label: "{win[title]}"
+      label_alt: "{win[title]}"
+      label_no_window: ""
+      label_icon: true
+      label_icon_size: 16
+      max_length: 32
+      max_length_ellipsis: "..."
+      monitor_exclusive: false
+  komorebi_workspaces:
+    type: "komorebi.workspaces.WorkspaceWidget"
+    options:
+      label_offline: "Komorebi Offline"
+      label_workspace_btn: "{index}"
+      label_workspace_active_btn: "{index}"
+      label_workspace_populated_btn: "{index}"
+      label_default_name: ""
+      label_zero_index: false
+      hide_empty_workspaces: true
+      hide_if_offline: true
+      toggle_workspace_layer:
+        enabled: false
+        tiling_label: "Tiling"
+        floating_label: "Floating"
+      app_icons:
+        enabled_populated: false
+        enabled_active: false
+        size: 12
+        max_icons: 0
+        hide_label: false
+        hide_duplicates: false
+        hide_floating: false
+  komorebi_active_layout:
+    type: "komorebi.active_layout.ActiveLayoutWidget"
+    options:
+      hide_if_offline: true
+      label: "{layout_name}"
+      layouts: ["bsp", "columns", "rows", "grid"]
+      layout_icons:
+        bsp: "\udb83\ude6b"
+        columns: "\udb81\udd6d"
+        rows: "\udb81\udd71"
+        grid: "\udb81\udd70"
+        scrolling: "\uebf7"
+        monocle: "\uf06f"
+        maximized: "\uf06f"
+        floating: "\uf2d2"
+        paused: "\udb83\udf89"
+        tiling: "\udb81\ude40"
+      layout_menu:
+        blur: false
+        round_corners: true
+        round_corners_type: "normal"
+        border_color: "System"
+        alignment: "left"
+        direction: "down"
+        offset_top: 6
+        offset_left: 0
+        show_layout_icons: true
+      callbacks:
+        on_left: "toggle_layout_menu"
+        on_right: "next_layout"
+        on_middle: "do_nothing"
+      keybindings:
+        - keys: "ctrl+alt+n"
+          action: "next_layout"
+  systray:
+    type: "yasb.systray.SystrayWidget"
+    options:
+      class_name: "systray"
+      label_collapsed: "\uf107"
+      label_expanded: "\uf106"
+      label_position: "left" # left/right
+      icon_size: 16 # between 8 and 64
+      pin_click_modifier: "alt" # ctrl/alt/shift
+      show_unpinned: true
+      show_unpinned_button: true
+      show_battery: false
+      show_in_popup: 1
+      show_volume: false
+      show_network: true
+      use_hook: true # Whether to use the new systray hook instead of the legacy systray monitor
+      icons_per_row: 5
+      hide_icons: [] # Optional, list of process names to hide (e.g. ["discord"])
+      popup:
+        blur: false
+        round_corners: true
+        round_corners_type: "normal"
+        border_color: "None"
+        alignment: "center"
+        direction: "down"
+        offset_top: 6
+        offset_left: 0
+  wallpapers:
+    type: "yasb.wallpapers.WallpapersWidget"
+    options:
+      label: "<span>\udb83\udc8d</span>"
+      change_automatically: false
+      image_path: "D:\\photo\\Wallpaper"
+      engine:
+        enabled: true
+        animation: "diamond" # circle/slide_top/diamond/split
+      gallery:
+        image_width: 520
+        image_corner_radius: 6
+        type: "strip" # default/magnified/strip/slide
+        orientation: "portrait" # landscape/portrait
+        accent_color: "auto"
+      callbacks:
+        on_left: "toggle_gallery"
+        on_right: "change_wallpaper"
+        on_middle: "do_nothing"
+      keybindings:
+        - keys: "ctrl+alt+w"
+          action: "toggle_gallery"
+          screen: "primary" # active/cursor/primary
+  language:
+    type: "yasb.language.LanguageWidget"
+    options:
+      label: "{lang[language_code]}"
+      label_alt: "{lang[full_name]}"
+      update_interval: 1
+      language_menu:
+        blur: false
+        round_corners: true
+        round_corners_type: "normal"
+        border_color: "System"
+        alignment: "right"
+        direction: "down"
+        offset_top: 6
+        offset_left: 0
+        show_layout_icon: true
+        layout_icon: "\udb80\udf0c"
+      callbacks:
+        on_left: "toggle_menu"
+        on_right: "toggle_label"
+        on_middle: "do_nothing"
+  quick_launch:
+    type: "yasb.quick_launch.QuickLaunchWidget"
+    options:
+      label: "<span>\uf002</span>"
+      search_placeholder: "Search"
+      max_results: 30
+      show_icons: true
+      icon_size: 32
+      popup:
+        width: 650
+        height: 400
+        blur: false
+        round_corners: true
+        round_corners_type: "normal"
+        border_color: "System"
+        dark_mode: true
+      providers:
+        calculator:
+          enabled: true
+          prefix: "="
+        web_search:
+          enabled: true
+          prefix: "?"
+          engine: "bing"
+          remove_engines:
+            - "brave"
+            - "duckduckgo"
+            - "x"
+            - "reddit"
+            - "stackoverflow"
+            #- "google"
+            #- "wikipedia"
+            #- "youtube"
+            #- "github"
+        file_search:
+          enabled: true
+          prefix: "/"
+          show_path: true
+          backend: "index"
+        settings:
+          enabled: true
+          prefix: "#"
+        bookmarks:
+          enabled: true
+          prefix: "@"
+          browser: "edge" # chrome/brave
+          profile: "Profile 1"
+      callbacks:
+        on_left: "toggle_quick_launch"
+        on_right: "do_nothing"
+        on_middle: "do_nothing"
+      keybindings:
+        - keys: "alt+enter"
+          action: "toggle_quick_launch"
+          screen: "primary"
+  control_center:
+    type: "yasb.control_center.ControlCenterWidget"
+    options:
+      label: "<span>\ueaf8</span>"
+      tooltip: true
+      sections_order:
+        - "power"
+        #- "system_controls"
+        - "quick_actions"
+        - "sliders"
+        - "media"
+      popup:
+        alignment: "right"
+        direction: "down"
+        border_color: "None"
+        round_corners: false
+        blur: false
+        round_corners_type: "normal"
+        offset_top: 6
+        offset_left: 0
+      sections:
+        system_controls:
+          profile_image_size: 28
+          power_icon: "\uE7E8"
+          lock_icon: "\uE72E"
+          settings_icon: "\uE713"
+        quick_actions:
+          show: true
+          columns: 2
+          label_position: "default"
+          actions:
+            - id: "toggle_mute"
+              label: "Mute"
+              icon: "\ue74f"
+            - id: "toggle_mic_mute"
+              label: "Mic Mute"
+              icon: "\uF12E"
+            - id: "screenshot"
+              label: "Screenshot"
+              icon: "\ue91b"
+            - id: "toggle_theme"
+              label: "Dark Mode"
+              icon: "\uE708"
+        sliders:
+          show: true
+          brightness:
+            show_slider: true
+            icon: "\uE706"
+            show_source_selector: true
+            source_selector_icon: "\uE972"
+          volume:
+            show_slider: true
+            icon: "\uE767"
+            show_source_selector: true
+            source_selector_icon: "\uE972"
+          microphone:
+            show_slider: true
+            icon: "\uE720"
+            show_source_selector: true
+            source_selector_icon: "\uE972"
+        media:
+          show: true
+          thumbnail_size: 36
+          thumbnail_radius: 4
+          icons:
+            prev_track: "\ue622"
+            next_track: "\ue623"
+            play: "\uf5b0"
+            pause: "\ue62e"
+        power:
+          show: true
+          power_plan_title: "Power Plan"
+          power_mode_title: "Power Mode"
+          button_menu_icon: "\ue76c"
+      callbacks:
+        on_left: "toggle_menu"
+        on_right: "do_nothing"
+        on_middle: "do_nothing"
+  media:
+    type: "yasb.media.MediaWidget"
+    options:
+      label: "{title}{s}"
+      label_alt: "{title}{s}{artist}"
+      separator: " - "
+      hide_empty: true
+      max_field_size:
+        label: 24
+        label_alt: 20
+      show_thumbnail: false
+      controls_only: false
+      controls_left: true
+      controls_hide: true
+      thumbnail_alpha: 80
+      thumbnail_padding: 8
+      thumbnail_corner_radius: 16
+      icons:
+        prev_track: "\ue892"
+        next_track: "\ue893"
+        play: "\ue768"
+        pause: "\ue769"
+      media_menu:
+        blur: false
+        round_corners: true
+        round_corners_type: "normal"
+        border_color: "System"
+        alignment: "center"
+        direction: "down"
+        offset_top: 6
+        offset_left: 0
+        thumbnail_corner_radius: 8
+        thumbnail_size: 120
+        max_title_size: 60
+        max_artist_size: 50
+        show_source: true
+      media_menu_icons:
+        play: "\uf04b"
+        pause: "\uf04c"
+        prev_track: "\udb81\udcae"
+        next_track: "\udb81\udcad"
+      scrolling_label:
+        enabled: true
+        update_interval_ms: 33
+        style: "left" # left/right/bounce/bounce-ease
+        separator: " | "
+        label_padding: 0
+        always_scroll: true
+        # Easing curve params: https://www.desmos.com/calculator/j7eamemxzi
+        ease_slope: 20
+        ease_pos: 0.8
+        ease_min: 0.5
+      progress_bar:
+        enabled: false # Whether to enable the progress bar on the widget.
+        alignment: "center" # top/bottom/center.
+      callbacks:
+        on_left: "toggle_media_menu"
+        on_middle: "do_nothing"
+        on_right: "do_nothing"
+  audio_visualizer:
+    type: "yasb.audio_visualizer.AudioVisualizerWidget"
+    options:
+      style: "bars"
+      height: 12
+      smoothness: 80
+      sensitivity: 50
+      auto_gain: true
+      framerate: 60
+      freq_min: 500
+      freq_max: 12000
+      hide_idle: true
+      hide_idle_after: 2000
+      channels: "stereo"
+      mono_option: "average"
+      reverse: false
+      mirror: false
+      bars:
+        count: 10
+        width: 2
+        gap: 4
+      waves:
+        width: 80
+      dots:
+        count: 30
+        size: 1
+        gap: 2
+  systeminfo-grouper:
+    type: "yasb.grouper.GrouperWidget"
+    options:
+      class_name: "systeminfo-grouper"
+      widgets: ["memory", "cpu", "battery"] # gpu
+      collapse_options:
+        enabled: true
+        expanded_label: "\uf053"
+        collapsed_label: "\uf0e7"
+        label_position: "right"
+  cpu:
+    type: "yasb.cpu.CpuWidget"
+    options:
+      label: "<span>\uf4bc</span> {info[percent][total]}%"
+      label_alt: "<span>\uf437</span> {info[freq][current]} MHz"
+      update_interval: 2000
+      cpu_thresholds:
+        low: 25
+        medium: 50
+        high: 90
+      histogram_icons:
+        - "\u2581" # 0%
+        - "\u2581" # 10%
+        - "\u2582" # 20%
+        - "\u2583" # 30%
+        - "\u2584" # 40%
+        - "\u2585" # 50%
+        - "\u2586" # 60%
+        - "\u2587" # 70%
+        - "\u2588" # 80%+
+      histogram_num_columns: 8
+      menu:
+        enabled: true
+        show_graph: true
+        show_graph_grid: true
+        graph_history_size: 60
+        round_corners: true
+        border_color: "None"
+        blur: false
+      callbacks:
+        on_left: "toggle_label"
+        on_right: "toggle_menu"
+        on_middle: "do_nothing"
+  memory:
+    type: "yasb.memory.MemoryWidget"
+    options:
+      label: "<span>\uf4bc</span> {virtual_mem_used} / {virtual_mem_total}"
+      label_alt: "<span>\uf4bc</span> VIRT: {virtual_mem_percent}% / SWAP: {swap_mem_percent}%"
+      update_interval: 5000
+      memory_thresholds:
+        low: 25
+        medium: 50
+        high: 90
+      histogram_icons:
+        - "\u2581" # 0%
+        - "\u2581" # 10%
+        - "\u2582" # 20%
+        - "\u2583" # 30%
+        - "\u2584" # 40%
+        - "\u2585" # 50%
+        - "\u2586" # 60%
+        - "\u2587" # 70%
+        - "\u2588" # 80%+
+      menu:
+        enabled: true
+        show_graph: true
+        show_graph_grid: true
+        graph_history_size: 60
+        round_corners: true
+        border_color: "None"
+        blur: false
+      callbacks:
+        on_left: "toggle_label"
+        on_right: "toggle_menu"
+        on_middle: "do_nothing"
+  battery:
+    type: "yasb.battery.BatteryWidget"
+    options:
+      label: "{icon} {percent}%"
+      label_alt: "{icon} time: {time_remaining}"
+      charging_options:
+        icon_format: "{charging_icon}"
+      status_icons:
+        icon_charging: "\udb80\udc84"
+        icon_critical: "\udb80\udc7a"
+        icon_low: "\udb80\udc7b"
+        icon_medium: "\udb80\udc7e"
+        icon_high: "\udb80\udc80"
+        icon_full: "\udb80\udc79"
+      status_thresholds:
+        critical: 10
+        low: 45
+        medium: 75
+        high: 85
+        full: 100
+  lines:
+    type: "yasb.custom.CustomWidget"
+    options:
+      label: "\u007c"
+      label_alt: "\u007c"
+      class_name: "separator-widget"
+      callbacks:
+        on_left: "do_nothing"
+        on_right: "do_nothing"
+        on_middle: "do_nothing"
+
+  # test port
+
+  recycle_bin:
+    type: "yasb.recycle_bin.RecycleBinWidget"
+    options:
+      label: "{icon}"
+      label_alt: "{icon} Items {items_count} / ({items_size})"
+      icons:
+        bin_empty: "\udb82\ude7a"
+        bin_filled: "\udb82\ude79"
+      show_confirmation: true
+      callbacks:
+        on_left: "open_bin"
+        on_right: "toggle_label"
+        on_middle: "empty_bin"
+  traffic:
+    type: "yasb.traffic.TrafficWidget"
+    options:
+      label: "{download_speed} | {upload_speed}"
+      label_alt: "Download {download_speed} | Upload {upload_speed}"
+      update_interval: 1000
+      menu:
+        blur: false
+        round_corners: true
+        round_corners_type: "normal"
+        border_color: "System"
+        alignment: "center"
+        direction: "down"
+        offset_top: 6
+        offset_left: 0
+      callbacks:
+        on_left: "toggle_menu"
+        on_right: "toggle_label"
+        on_middle: "do_nothing"
+  wifi:
+    type: "yasb.wifi.WifiWidget"
+    options:
+      label: "<span>{wifi_icon}</span>"
+      label_alt: "{wifi_name} {wifi_strength}%"
+      update_interval: 5000
+      ethernet_label: "<span>{wifi_icon}</span>"
+      ethernet_label_alt: "<span>{wifi_icon}</span>{ip_addr}"
+      ethernet_icon: "\ueba9"
+      get_exact_wifi_strength: false # Optional. Will require location access permission if true.
+      wifi_icons: [
+          "\udb82\udd2e", # 0% strength
+          "\udb82\udd1f", # 1-24% strength
+          "\udb82\udd22", # 25-49% strength
+          "\udb82\udd25", # 50-74% strength
+          "\udb82\udd28", # 75-100% strength
+        ]
+      menu_config:
+        blur: false
+        round_corners: true
+        round_corners_type: "normal"
+        border_color: "None"
+        alignment: "center"
+        direction: "down"
+        offset_top: 6
+        offset_left: 0
+        wifi_icons_secured: ["\ue670", "\ue671", "\ue672", "\ue673"]
+        wifi_icons_unsecured: ["\uec3c", "\uec3d", "\uec3e", "\uec3f"]
+      callbacks:
+        on_left: "toggle_menu"
+        on_right: "toggle_label"
+        on_middle: "do_nothing"
+  bluetooth:
+    type: "yasb.bluetooth.BluetoothWidget"
+    options:
+      label: "<span>{icon}</span>"
+      label_alt: "<span>{icon}</span>"
+      class_name: ""
+      label_no_device: "No devices connected"
+      label_device_separator: ", "
+      max_length: null
+      max_length_ellipsis: "..."
+      tooltip: true
+      icons:
+        bluetooth_on: "\ue702"
+        bluetooth_off: "\ue702"
+        bluetooth_connected: "\ue702"
+      device_aliases: []
+      menu_config:
+        blur: false
+        round_corners: true
+        round_corners_type: "normal"
+        border_color: "System"
+        alignment: "right"
+        direction: "down"
+        offset_top: 6
+        offset_left: 0
+        labels:
+          title: "Bluetooth"
+          your_devices: "Your devices"
+          new_devices: "New devices"
+          not_connected: "Not connected"
+          connected: "Connected"
+          more_settings: "More Bluetooth settings"
+          connect: "Connect"
+          disconnect: "Disconnect"
+          connecting: "Connecting"
+          disconnecting: "Disconnecting"
+          pair: "Pair"
+          manage: "Manage"
+          power_on: "On"
+          power_off: "Off"
+        device_icons:
+          headphones: "\ue7f6"
+          headset: "\ue95b"
+          speaker: "\ue7f5"
+          phone: "\ue8ea"
+          tablet: "\ue70a"
+          laptop: "\ue7f8"
+          computer: "\ue950"
+          keyboard: "\ue765"
+          mouse: "\ue962"
+          controller: "\ue7fc"
+          watch: "\ue918"
+          camera: "\ue722"
+          generic: "\ue702"
+          battery:
+            empty: "\ueba0"
+            low: "\ueba2"
+            medium: "\ueba5"
+            high: "\ueba8"
+            full: "\uebaa"
+          scan: "\ue72c"
+      callbacks:
+        on_left: "toggle_menu"
+        on_middle: "do_nothing"
+        on_right: "do_nothing"
+      keybindings: []
   gpu:
     type: "yasb.gpu.GpuWidget"
     options:

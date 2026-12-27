@@ -6,10 +6,10 @@
   --icons-font-fallback: "JetBrainsMono NFP", "JetBrainsMono Nerd Font Propo";
   --system-font: "Segoe UI Variable", "Segoe UI";
   --specialFont: "Segoe UI Variable", "Segoe UI";
-  --border-radius: 14;
-  --border-radius2: 4;
-  --border-radius3: 10;
-  --border-radiusWallpapers: 10;
+  --border-radius: 14px;
+  --border-radius2: 4px;
+  --border-radius3: 10px;
+  --border-radiusWallpapers: 10px;
   --fontSize: 12px;
   --iconSize: 16px;
   --fontSizeLarge: 16px;
@@ -1199,7 +1199,7 @@ Example: "Windows Media" becomes "windows-media" */
 }
 /* Search loader line color */
 .quick-launch-popup .search .loader-line {
-  color: #449bff;
+  color: var(--accent);
 }
 .quick-launch-popup .search .search-icon {
   font-family: var(--icons-font);
@@ -1225,9 +1225,9 @@ Example: "Windows Media" becomes "windows-media" */
 }
 /* Search prefix styling (e.g., ">" for commands) */
 .quick-launch-popup .search .prefix {
-  background: #2167d8;
+  background: var(--accent);
   border-radius: 6px;
-  color: var(--text);
+  color: var(--accentText);
   padding: 0px 8px 0px 8px;
   margin-top: 2px;
   margin-right: 4px;
@@ -1242,7 +1242,7 @@ Example: "Windows Media" becomes "windows-media" */
   background: transparent;
   padding: 8px;
 }
-/* Individual result item here you can set font szie for title */
+/* Individual result item here you can set font size for title */
 .quick-launch-popup .results-list-view {
   font-size: var(--fontSizeLarge);
   font-family: var(--system-font);
@@ -1256,7 +1256,7 @@ Example: "Windows Media" becomes "windows-media" */
   font-weight: var(--fontWeight);
 }
 .quick-launch-popup .results-list-view .separator {
-  color: rgba(255, 255, 255, 0.6);
+  color: var(--subtext);
   font-size: 13px;
   font-family: var(--system-font);
   font-weight: var(--fontWeight);
@@ -1822,39 +1822,41 @@ which is 16 pixels same as the other sections. */
 
 /*traffic */
 .traffic-menu {
-  background-color: rgba(24, 25, 27, 0.85);
+  background-color: var(--background);
+  border: 1px solid var(--border);
+  border-radius: var(--border-radius);
   min-width: 280px;
 }
 .traffic-menu .header {
-  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
-  background-color: rgba(24, 25, 27, 0.8);
+  border-bottom: 1px solid var(--border);
+  background-color: transparent;
 }
 .traffic-menu .header .title {
   padding: 8px;
   font-size: 16px;
-  font-weight: 600;
-  font-family: "Segoe UI";
-  color: #ffffff;
+  font-weight: var(--fontWeight);
+  font-family: var(--system-font);
+  color: var(--text);
 }
 .traffic-menu .header .reset-button {
   font-size: 11px;
   padding: 4px 8px;
   margin-right: 8px;
-  font-family: "Segoe UI";
-  border-radius: 4px;
-  font-weight: 600;
+  font-family: var(--system-font);
+  border-radius: var(--border-radius2);
+  font-weight: var(--fontWeight);
   background-color: transparent;
   border: none;
 }
 .traffic-menu .reset-button:hover {
-  color: #ffffff;
-  background-color: rgba(255, 255, 255, 0.05);
-  border: 1px solid rgba(255, 255, 255, 0.1);
+  color: var(--text);
+  background-color: var(--hover);
+  border: 1px solid var(--border);
 }
 .traffic-menu .reset-button:pressed {
-  color: #ffffff;
-  background-color: rgba(255, 255, 255, 0.1);
-  border: 1px solid rgba(255, 255, 255, 0.2);
+  color: var(--accentText);
+  background-color: var(--accent);
+  border: 1px solid var(--accent);
 }
 /* Speed column styles */
 .traffic-menu .download-speed,
@@ -1865,46 +1867,43 @@ which is 16 pixels same as the other sections. */
   margin-left: 12px;
   margin-top: 16px;
   margin-bottom: 0;
-  border-bottom: 1px solid rgba(255, 255, 255, 0.2);
-}
-.traffic-menu .download-speed {
-  margin-left: 12px;
-  margin-right: 12px;
+  border-bottom: 1px solid var(--border);
 }
 .traffic-menu .speed-separator {
   max-width: 1px;
-  background-color: rgba(255, 255, 255, 0.2);
+  background-color: var(--border);
   margin: 32px 0 16px 0;
 }
 .traffic-menu .upload-speed-value,
 .traffic-menu .download-speed-value {
   font-size: 24px;
   font-weight: 900;
-  font-family: "Segoe UI";
-  color: #bcc2c5;
+  font-family: var(--system-font);
+  color: var(--text);
 }
 .traffic-menu .upload-speed-unit,
 .traffic-menu .download-speed-unit {
   font-size: 13px;
-  font-family: "Segoe UI";
-  font-weight: 600;
+  font-family: var(--system-font);
+  font-weight: var(--fontWeight);
+  color: var(--accent);
   padding-top: 4px;
 }
 .traffic-menu .upload-speed-placeholder,
 .traffic-menu .download-speed-placeholder {
-  color: #747474;
+  color: var(--subtext);
   font-size: 11px;
-  font-family: "Segoe UI";
+  font-family: var(--system-font);
   padding: 0 0 4px 0;
 }
 
 /* Section and data styles */
 .traffic-menu .section-title {
   font-size: 12px;
-  font-weight: 600;
-  color: #7c8192;
+  font-weight: var(--fontWeight);
+  color: var(--subtext);
   margin-bottom: 4px;
-  font-family: "Segoe UI";
+  font-family: var(--system-font);
 }
 .traffic-menu .session-section,
 .traffic-menu .today-section,
@@ -1912,18 +1911,19 @@ which is 16 pixels same as the other sections. */
   margin: 8px 8px 0 8px;
   padding: 0 10px 10px 10px;
   background-color: transparent;
-  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  border-bottom: 1px solid var(--border);
 }
 .traffic-menu .data-text {
   font-size: 13px;
-  color: #afb5cc;
+  color: var(--subtext);
   padding: 2px 0;
-  font-family: "Segoe UI";
+  font-family: var(--system-font);
 }
 .traffic-menu .data-value {
-  font-weight: 600;
+  font-weight: var(--fontWeight);
   font-size: 13px;
-  font-family: "Segoe UI";
+  font-family: var(--system-font);
+  color: var(--text);
   padding: 2px 0;
 }
 
@@ -1931,26 +1931,28 @@ which is 16 pixels same as the other sections. */
 .traffic-menu .interface-info,
 .traffic-menu .internet-info {
   font-size: 12px;
-  color: #6f7486;
+  color: var(--subtext);
   padding: 8px 0;
-  font-family: "Segoe UI";
+  font-family: var(--system-font);
 }
 .traffic-menu .internet-info {
-  background-color: rgba(68, 68, 68, 0.1);
+  background-color: var(--mutedBG);
 }
 .traffic-menu .internet-info.connected {
-  background-color: rgba(166, 227, 161, 0.096);
-  color: #a6e3a1;
+  background-color: var(--background2);
+  color: var(--accent);
 }
 .traffic-menu .internet-info.disconnected {
-  background-color: rgba(243, 139, 168, 0.1);
-  color: #f38ba8;
+  background-color: transparent;
+  color: var(--redFlash);
 }
 
-/*wifi */
+/*wifi*/
 .wifi-menu {
-  font-family: "Segoe UI";
-  background-color: rgba(17, 17, 27, 0.4);
+  font-family: var(--system-font);
+  background-color: var(--background);
+  border: 1px solid var(--border);
+  border-radius: var(--border-radius);
   max-height: 350px;
   min-height: 375px;
   min-width: 375px;
@@ -1958,33 +1960,33 @@ which is 16 pixels same as the other sections. */
 
 .wifi-menu .progress-bar {
   max-height: 2px;
-  color: #4cc2ff;
+  color: var(--accent);
 }
 
 .wifi-menu .header {
-  font-family: "Segoe UI";
+  font-family: var(--system-font);
   font-size: 14px;
-  font-weight: 600;
+  font-weight: var(--fontWeight);
   margin-bottom: 2px;
   padding: 12px;
-  background-color: rgba(17, 17, 27, 0.6);
-  color: white;
-  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  background-color: transparent;
+  color: var(--text);
+  border-bottom: 1px solid var(--border);
 }
 
 .wifi-menu .error-message {
-  font-family: "Segoe UI";
+  font-family: var(--system-font);
   font-size: 14px;
-  font-weight: 600;
+  font-weight: var(--fontWeight);
   margin-bottom: 2px;
   padding: 12px;
-  background-color: red;
-  color: white;
-  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  background-color: var(--redFlash);
+  color: var(--accentText);
+  border-bottom: 1px solid var(--border);
 }
 
 .wifi-menu .wifi-list {
-  background-color: rgba(17, 17, 27, 0.8);
+  background-color: var(--background);
   margin-right: 3px;
 }
 
@@ -1995,14 +1997,14 @@ which is 16 pixels same as the other sections. */
 }
 
 .wifi-menu .wifi-item:hover {
-  background-color: rgba(255, 255, 255, 0.05);
-  border-radius: 6px;
+  background-color: var(--hover);
+  border-radius: var(--border-radius2);
 }
 
 .wifi-menu .wifi-item[active="true"] {
-  background-color: rgba(255, 255, 255, 0.15);
+  background-color: var(--background2);
   font-size: 14px;
-  border-radius: 6px;
+  border-radius: var(--border-radius2);
   min-height: 80px;
 }
 
@@ -2010,28 +2012,33 @@ which is 16 pixels same as the other sections. */
   font-family: "Segoe Fluent Icons";
   font-size: 26px;
   margin-right: 10px;
+  color: var(--accent);
 }
 
 .wifi-menu .wifi-item .name {
-  font-family: "Segoe UI";
+  font-family: var(--system-font);
   font-size: 14px;
   margin-right: 10px;
+  color: var(--subtext);
 }
 
 .wifi-menu .wifi-item .password {
-  font-family: "Segoe UI";
+  font-family: var(--system-font);
   background-color: transparent;
   font-size: 14px;
+  color: var(--text);
 }
 
 .wifi-menu .wifi-item .status {
-  font-family: "Segoe UI";
+  font-family: var(--system-font);
   font-size: 14px;
+  color: var(--subtext);
 }
 
 .wifi-menu .wifi-item .strength {
-  font-family: "Segoe UI";
+  font-family: var(--system-font);
   font-size: 14px;
+  color: var(--accent);
 }
 
 .wifi-menu .wifi-item .controls-container {
@@ -2039,39 +2046,41 @@ which is 16 pixels same as the other sections. */
 }
 
 .wifi-menu .wifi-item .connect {
-  background-color: rgba(255, 255, 255, 0.15);
+  background-color: var(--background2);
+  color: var(--text);
   padding: 4px 30px;
-  border-radius: 4px;
+  border-radius: var(--border-radius2);
   border: none;
   font-size: 14px;
 }
 
 .wifi-menu .wifi-item .connect:hover {
-  background-color: rgba(255, 255, 255, 0.2);
+  background-color: var(--hover);
 }
 
 .wifi-menu .wifi-item .connect:pressed {
-  background-color: rgba(255, 255, 255, 0.3);
+  background-color: var(--accent);
+  color: var(--accentText);
 }
 
 .wifi-menu .footer {
   font-size: 12px;
-  font-weight: 600;
+  font-weight: var(--fontWeight);
   padding: 12px;
   margin-top: 2px;
-  color: #9399b2;
-  background-color: rgba(17, 17, 27, 0.6);
-  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  color: var(--subtext);
+  background-color: transparent;
+  border-top: 1px solid var(--border);
 }
 
 .wifi-menu .footer .settings-button {
-  font-family: "Segoe UI";
+  font-family: var(--system-font);
   background-color: transparent;
   border: none;
   padding: 0 2px;
   min-width: 26px;
   min-height: 26px;
-  color: #fff;
+  color: var(--text);
 }
 
 .wifi-menu .footer .refresh-icon {
@@ -2080,12 +2089,12 @@ which is 16 pixels same as the other sections. */
   border: none;
   min-width: 26px;
   min-height: 26px;
-  color: #fff;
+  color: var(--text);
 }
 
 .wifi-menu .footer .refresh-icon:hover {
-  background-color: rgba(255, 255, 255, 0.1);
-  border-radius: 4px;
+  background-color: var(--hover);
+  border-radius: var(--border-radius2);
 }
 
 /*bluetooth*/

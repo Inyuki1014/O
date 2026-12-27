@@ -66,7 +66,7 @@
   --subtext: #a6adc8;
 
   /* Gruvbox Material Dark Soft */
-  /*--background: #32302F;
+  /* --background: #32302F;
     --background2: #45403D;
     --accent: #DDC7A1;
     --text: #DDC7A1;
@@ -137,7 +137,7 @@
     --redFlash: #f7768e;
     --subtext: #9aa5ce; */
 
-  /* Monochrome Light*/
+  /*  Monochrome Light */
   /* --background: #e5e7eb;
     --background2: #a4a4a4;
     --accent: #2f2f36;
@@ -150,7 +150,7 @@
     --subtext: #4B565C; */
 
   /* MonochromeAccentDark */
-  /*--background: #18181b;
+  /* --background: #18181b;
     --background2: #3f3f42;
     --accent: var(--yasb-accent);
     --text: #e5e7eb;
@@ -161,7 +161,7 @@
     --redFlash: #e5e7eb;
     --subtext: #e5e7eb; */
 
-  /* MonochromeAccentLight*/
+  /* MonochromeAccentLight */
   /* --background: #e5e7eb;
     --background2: #a4a4a4;
     --accent: var(--yasb-accent-dark2);
@@ -336,7 +336,7 @@
 .widget .icon {
   font-size: var(--iconSize);
   font-weight: var(--fontWeight);
-  color: var(--yasb-icon-fg);
+  color: var(--text);
   font-family: var(--icons-font-fallback);
 }
 
@@ -547,7 +547,7 @@
   font-size: 14px;
   font-family: var(--system-font);
   font-weight: var(--fontWeight);
-  color: var(--text-muted);
+  color: var(--subtext);
   background-color: var(--background2);
   border: 1px solid transparent;
   border-radius: 4px;
@@ -1939,7 +1939,7 @@ which is 16 pixels same as the other sections. */
   background-color: var(--mutedBG);
 }
 .traffic-menu .internet-info.connected {
-  background-color: var(--background2);
+  background-color: transparent;
   color: var(--accent);
 }
 .traffic-menu .internet-info.disconnected {
@@ -1953,7 +1953,6 @@ which is 16 pixels same as the other sections. */
   background-color: var(--background);
   border: 1px solid var(--border);
   border-radius: var(--border-radius);
-  max-height: 350px;
   min-height: 375px;
   min-width: 375px;
 }
@@ -2100,49 +2099,53 @@ which is 16 pixels same as the other sections. */
 /*bluetooth*/
 .bluetooth-widget .icon.bt-off,
 .bluetooth-widget .label.bt-off {
-  color: #888;
+  color: var(--subtext);
 }
 .bluetooth-widget .icon.bt-on,
 .bluetooth-widget .label.bt-on {
-  color: #4cc2ff;
+  color: var(--text);
 }
 .bluetooth-widget .icon.bt-connected,
 .bluetooth-widget .label.bt-connected {
-  color: #00c800;
+  color: var(--accent);
 }
 .bluetooth-menu {
-  background: rgba(28, 28, 28, 0.6);
+  background: var(--background);
+  border: 1px solid var(--border);
+  border-radius: var(--border-radius);
   min-width: 360px;
   min-height: 480px;
 }
 .bluetooth-menu .header {
   padding: 12px;
-  background-color: rgba(0, 0, 0, 0.2);
-  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  background-color: transparent;
+  border-bottom: 1px solid var(--border);
 }
 .bluetooth-menu .header .title {
   font-size: 14px;
-  font-weight: 600;
-  color: white;
+  font-weight: var(--fontWeight);
+  font-family: var(--system-font);
+  color: var(--text);
 }
 .bluetooth-menu .header .power-button {
-  background-color: rgba(255, 255, 255, 0.12);
+  background-color: var(--background2);
   border: none;
-  border-radius: 4px;
-  color: #fff;
+  border-radius: var(--border-radius2);
+  color: var(--text);
   font-size: 11px;
-  font-weight: 600;
+  font-weight: var(--fontWeight);
+  font-family: var(--system-font);
   padding: 4px 14px;
   margin-left: 8px;
 }
 .bluetooth-menu .header .power-button:checked {
-  background-color: #4cc2ff;
-  color: #000;
+  background-color: var(--accent);
+  color: var(--accentText);
 }
 .bluetooth-menu .progress-bar {
   min-height: 2px;
   max-height: 2px;
-  color: #4cc2ff;
+  color: var(--accent);
 }
 .bluetooth-menu .bluetooth-list {
   background-color: transparent;
@@ -2152,29 +2155,31 @@ which is 16 pixels same as the other sections. */
 }
 .bluetooth-menu .section-title {
   font-size: 12px;
-  font-weight: 600;
+  font-weight: var(--fontWeight);
+  font-family: var(--system-font);
   padding: 10px 12px 4px;
-  color: rgba(255, 255, 255, 0.6);
+  color: var(--subtext);
 }
 .bluetooth-menu .error-message {
   font-size: 12px;
-  font-weight: 600;
-  padding: 6px 0;
-  background-color: #92242d;
-  color: #e7bfc2;
+  font-weight: var(--fontWeight);
+  font-family: var(--system-font);
+  padding: 6px 12px;
+  background-color: var(--redFlash);
+  color: var(--accentText);
 }
 .bluetooth-menu .bluetooth-item {
   min-height: 44px;
   padding: 6px 12px;
   margin: 2px 4px;
-  border-radius: 6px;
+  border-radius: var(--border-radius2);
 }
 .bluetooth-menu .bluetooth-item:hover {
-  background-color: rgba(255, 255, 255, 0.05);
+  background-color: var(--hover);
 }
 .bluetooth-menu .bluetooth-item.active {
-  background-color: rgba(255, 255, 255, 0.1);
-  border-radius: 6px;
+  background-color: var(--background2);
+  border-radius: var(--border-radius2);
 }
 .bluetooth-menu .bluetooth-item .icon {
   font-family: "Segoe Fluent Icons";
@@ -2182,52 +2187,62 @@ which is 16 pixels same as the other sections. */
   margin-right: 12px;
   min-width: 28px;
   font-weight: 400;
+  color: var(--text);
 }
 .bluetooth-menu .bluetooth-item .name {
   font-size: 14px;
   font-weight: 600;
+  font-family: var(--system-font);
+  color: var(--text);
 }
 .bluetooth-menu .bluetooth-item .status {
   font-size: 12px;
-  color: rgba(255, 255, 255, 0.6);
-  font-weight: 600;
+  font-weight: var(--fontWeight);
+  font-family: var(--system-font);
+  color: var(--subtext);
 }
 .bluetooth-menu .bluetooth-item .battery {
   font-size: 13px;
-  font-weight: 600;
+  font-weight: var(--fontWeight);
+  font-family: var(--system-font);
+  color: var(--text);
   padding-right: 6px;
 }
 .bluetooth-menu .bluetooth-item .battery-icon {
   font-size: 18px;
-  font-weight: 400;
+  font-weight: var(--fontWeight);
   font-family: "Segoe Fluent Icons";
+  color: var(--accent);
 }
 .bluetooth-menu .bluetooth-item .controls-container {
   padding-top: 8px;
   padding-bottom: 8px;
 }
 .bluetooth-menu .bluetooth-item .connect {
-  background-color: rgba(255, 255, 255, 0.15);
+  background-color: var(--background2);
+  color: var(--text);
   padding: 4px 12px;
-  border-radius: 4px;
+  border-radius: var(--border-radius2);
   border: none;
   font-size: 12px;
-  font-weight: 600;
+  font-weight: var(--fontWeight);
+  font-family: var(--system-font);
 }
 .bluetooth-menu .bluetooth-item .connect:hover {
-  background-color: rgba(255, 255, 255, 0.22);
+  background-color: var(--hover);
 }
 .bluetooth-menu .footer {
   padding: 8px 12px;
-  background-color: rgba(0, 0, 0, 0.2);
-  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  background-color: transparent;
+  border-top: 1px solid var(--border);
 }
 .bluetooth-menu .footer .settings-button {
   background-color: transparent;
   border: none;
   font-size: 12px;
-  font-weight: 600;
-  cursor: pointer;
+  font-weight: var(--fontWeight);
+  font-family: var(--system-font);
+  color: var(--text);
 }
 .bluetooth-menu .footer .scan-icon {
   font-family: "Segoe Fluent Icons";
@@ -2236,16 +2251,18 @@ which is 16 pixels same as the other sections. */
   font-weight: 400;
   min-width: 28px;
   min-height: 28px;
-  color: #fff;
-  border-radius: 4px;
+  color: var(--text);
+  border-radius: var(--border-radius2);
 }
 .bluetooth-menu .footer .scan-icon:hover {
-  background-color: rgba(255, 255, 255, 0.1);
+  background-color: var(--hover);
 }
 
 /*gpu*/
 .gpu-popup {
-  background-color: rgba(28, 28, 28, 0.7);
+  background-color: var(--background);
+  border: 1px solid var(--border);
+  border-radius: var(--border-radius);
   min-width: 400px;
 }
 
@@ -2255,8 +2272,9 @@ which is 16 pixels same as the other sections. */
 }
 .gpu-popup .header .text {
   font-size: 16px;
-  font-family: "Segoe UI";
-  color: rgb(255, 255, 255);
+  font-family: var(--system-font);
+  font-weight: var(--fontWeight);
+  color: var(--text);
 }
 .gpu-popup .header .pin-btn {
   font-size: 14px;
@@ -2264,13 +2282,13 @@ which is 16 pixels same as the other sections. */
   font-family: "Segoe Fluent Icons";
   border: none;
   padding: 6px;
-  color: rgba(255, 255, 255, 0.6);
+  color: var(--subtext);
 }
 .gpu-popup .header .pin-btn:hover {
-  color: rgba(255, 255, 255, 0.6);
+  color: var(--text);
 }
 .gpu-popup .header .pin-btn.pinned {
-  color: #ffffff;
+  color: var(--accent);
 }
 /* Graph area */
 .gpu-popup .graph-container {
@@ -2278,21 +2296,21 @@ which is 16 pixels same as the other sections. */
   min-height: 64px;
 }
 .gpu-popup .gpu-graph {
-  color: #0f6bff; /* set the graph line/fill color */
+  color: var(--accent); /* set the graph line/fill color */
 }
 .gpu-popup .gpu-graph-grid {
-  color: rgba(255, 255, 255, 0.05); /* set the grid line color */
+  color: var(--border); /* set the grid line color */
 }
 .gpu-popup .gpu-temp-graph {
-  color: #ff6b35; /* orange for temperature */
+  color: var(--redFlash); /* orange for temperature */
 }
 .gpu-popup .gpu-temp-graph-grid {
-  color: rgba(255, 255, 255, 0.05); /* set the grid line color */
+  color: var(--border); /* set the grid line color */
 }
 .gpu-popup .graph-title {
   font-size: 12px;
-  color: rgba(255, 255, 255, 0.5);
-  font-family: "Segoe UI";
+  color: var(--subtext);
+  font-family: var(--system-font);
   padding: 0px 0px 4px 14px;
   margin-top: 12px; /* Add top margin to separate from 2nd graph */
 }
@@ -2305,23 +2323,23 @@ which is 16 pixels same as the other sections. */
   padding: 16px;
 }
 .gpu-popup .stats .stat-item {
-  background-color: rgba(255, 255, 255, 0.03);
-  border: 1px solid rgba(255, 255, 255, 0.04);
-  border-radius: 8px;
+  background-color: var(--background2);
+  border: 1px solid var(--border);
+  border-radius: var(--border-radius3);
   padding: 8px 12px;
   margin: 8px;
 }
 .gpu-popup .stats .stat-label {
   font-size: 13px;
-  color: rgba(255, 255, 255, 0.65);
-  font-family: "Segoe UI";
+  color: var(--subtext);
+  font-family: var(--system-font);
   font-weight: 400;
   padding: 6px 4px 2px 4px;
 }
 .gpu-popup .stats .stat-value {
   font-size: 20px;
   font-weight: 700;
-  color: #ffffff;
-  font-family: "Segoe UI";
+  color: var(--text);
+  font-family: var(--system-font);
   padding: 0 4px 12px 4px;
 }

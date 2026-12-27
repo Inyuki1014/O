@@ -51,7 +51,7 @@ bars:
         - power_menu
         - wifi
         - traffic
-        #- bluetooth
+        - bluetooth
       right:
         - systeminfo-grouper
         - lines
@@ -544,7 +544,7 @@ widgets:
     type: "yasb.grouper.GrouperWidget"
     options:
       class_name: "systeminfo-grouper"
-      widgets: ["memory", "cpu", "battery"] # gpu
+      widgets: ["memory", "cpu", "battery", "gpu"] # gpu
       collapse_options:
         enabled: true
         expanded_label: "\uf053"
@@ -777,7 +777,6 @@ widgets:
         on_left: "toggle_menu"
         on_middle: "do_nothing"
         on_right: "do_nothing"
-      keybindings: []
   gpu:
     type: "yasb.gpu.GpuWidget"
     options:

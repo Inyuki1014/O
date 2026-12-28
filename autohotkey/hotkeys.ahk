@@ -1,20 +1,30 @@
 #Requires AutoHotkey v2.0
-
-; 窗口焦点切换
+; 切換焦點視窗 (Alt + h/j/k/l)
 !h::Run("komorebic focus left",, "Hide")
 !j::Run("komorebic focus down",, "Hide")
 !k::Run("komorebic focus up",, "Hide")
 !l::Run("komorebic focus right",, "Hide")
-
-; 窗口位置移动
-!+h::Run("komorebic move left",, "Hide")
-!+j::Run("komorebic move down",, "Hide")
-!+k::Run("komorebic move up",, "Hide")
-!+l::Run("komorebic move right",, "Hide")
-
-; 工作区切换
+; 視窗位置移動 (Alt + Ctrl + h/j/k/l)
+^!h::Run("komorebic move left",, "Hide")
+^!j::Run("komorebic move down",, "Hide")
+^!k::Run("komorebic move up",, "Hide")
+^!l::Run("komorebic move right",, "Hide")
+; 切換工作區 (Alt + 1~5)
 !1::Run("komorebic focus-workspace 0",, "Hide")
 !2::Run("komorebic focus-workspace 1",, "Hide")
 !3::Run("komorebic focus-workspace 2",, "Hide")
 !4::Run("komorebic focus-workspace 3",, "Hide")
 !5::Run("komorebic focus-workspace 4",, "Hide")
+; 移動當前視窗到指定工作區 (Alt + Shift + Ctrl + 1~5)
+^+!1::Run("komorebic move-to-workspace 0",, "Hide")
+^+!2::Run("komorebic move-to-workspace 1",, "Hide")
+^+!3::Run("komorebic move-to-workspace 2",, "Hide")
+^+!4::Run("komorebic move-to-workspace 3",, "Hide")
+^+!5::Run("komorebic move-to-workspace 4",, "Hide")
+; Scrolling 滾動平移 (Alt + Shift + h/l)
+!+h::Run("komorebic pan left",, "Hide")
+!+l::Run("komorebic pan right",, "Hide")
+; 切換佈局與重載配置 (Alt + Shift + s/b/r)
+!+s::Run("komorebic change-layout scrolling",, "Hide")
+!+b::Run("komorebic change-layout bsp",, "Hide")
+!+r::Run("komorebic reload-configuration",, "Hide")

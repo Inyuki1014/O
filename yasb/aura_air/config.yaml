@@ -50,8 +50,8 @@ bars:
         - media
         - power_menu
         - wifi
-        - traffic
-        - bluetooth
+        #- traffic
+        #- bluetooth
       right:
         - systeminfo-grouper
         - lines
@@ -190,7 +190,7 @@ widgets:
       label_no_window: ""
       label_icon: true
       label_icon_size: 16
-      max_length: 32
+      max_length: 20
       max_length_ellipsis: "..."
       monitor_exclusive: false
   komorebi_workspaces:
@@ -544,12 +544,44 @@ widgets:
     type: "yasb.grouper.GrouperWidget"
     options:
       class_name: "systeminfo-grouper"
-      widgets: ["memory", "cpu", "battery", "gpu"] # gpu
+      widgets: ["memory", "cpu", "gpu", "battery"] # gpu
       collapse_options:
         enabled: true
         expanded_label: "\uf053"
         collapsed_label: "\uf0e7"
         label_position: "right"
+  memory:
+    type: "yasb.memory.MemoryWidget"
+    options:
+      label: "<span>\uf4bc</span> {virtual_mem_used} / {virtual_mem_total}"
+      label_alt: "<span>\uf4bc</span> VIRT: {virtual_mem_percent}% / SWAP: {swap_mem_percent}%"
+      update_interval: 5000
+      memory_thresholds:
+        low: 25
+        medium: 50
+        high: 90
+      histogram_icons:
+        - "\u2581" # 0%
+        - "\u2581" # 10%
+        - "\u2582" # 20%
+        - "\u2583" # 30%
+        - "\u2584" # 40%
+        - "\u2585" # 50%
+        - "\u2586" # 60%
+        - "\u2587" # 70%
+        - "\u2588" # 80%+
+      menu:
+        enabled: true
+        show_graph: true
+        show_graph_grid: true
+        graph_history_size: 60
+        round_corners: true
+        border_color: "None"
+        blur: false
+      callbacks:
+        on_left: "toggle_label"
+        on_right: "toggle_menu"
+        on_middle: "do_nothing"
   cpu:
     type: "yasb.cpu.CpuWidget"
     options:
@@ -571,38 +603,6 @@ widgets:
         - "\u2587" # 70%
         - "\u2588" # 80%+
       histogram_num_columns: 8
-      menu:
-        enabled: true
-        show_graph: true
-        show_graph_grid: true
-        graph_history_size: 60
-        round_corners: true
-        border_color: "None"
-        blur: false
-      callbacks:
-        on_left: "toggle_label"
-        on_right: "toggle_menu"
-        on_middle: "do_nothing"
-  memory:
-    type: "yasb.memory.MemoryWidget"
-    options:
-      label: "<span>\uf4bc</span> {virtual_mem_used} / {virtual_mem_total}"
-      label_alt: "<span>\uf4bc</span> VIRT: {virtual_mem_percent}% / SWAP: {swap_mem_percent}%"
-      update_interval: 5000
-      memory_thresholds:
-        low: 25
-        medium: 50
-        high: 90
-      histogram_icons:
-        - "\u2581" # 0%
-        - "\u2581" # 10%
-        - "\u2582" # 20%
-        - "\u2583" # 30%
-        - "\u2584" # 40%
-        - "\u2585" # 50%
-        - "\u2586" # 60%
-        - "\u2587" # 70%
-        - "\u2588" # 80%+
       menu:
         enabled: true
         show_graph: true
@@ -645,9 +645,7 @@ widgets:
         on_left: "do_nothing"
         on_right: "do_nothing"
         on_middle: "do_nothing"
-
   # test port
-
   recycle_bin:
     type: "yasb.recycle_bin.RecycleBinWidget"
     options:

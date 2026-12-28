@@ -1692,6 +1692,12 @@
   qproperty-fillbrush: var(--accent);
 }
 /* traffic */
+.traffic-widget .label {
+  min-width: 135px;
+  max-width: 135px;
+  font-family: var(--icons-font);
+  qproperty-alignment: AlignCenter;
+}
 .traffic-menu {
   background-color: var(--background);
   border-radius: var(--border-radius);
@@ -2189,4 +2195,18 @@
   font-weight: 700;
   font-family: var(--system-font);
   color: var(--text);
+}
+/* Grouper sysInfo*/
+.systemset-grouper .container {
+  /* The name of the css class is the name given in the config */
+  background-color: transparent;
+}
+.systemset-grouper .grouper-button {
+  border: none;
+  font-size: var(--iconSize);
+  font-family: var(--icons-font);
+  color: var(--text);
+}
+.systemset-grouper .grouper-button:hover {
+  color: var(--accent);
 }

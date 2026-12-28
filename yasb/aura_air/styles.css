@@ -750,8 +750,6 @@
   border: 0px solid var(--border);
 }
 /* Style for widget container. */
-.komorebi-workspaces .widget-container {
-}
 /* Style for buttons. */
 .komorebi-workspaces .ws-btn {
   border: none;
@@ -775,10 +773,6 @@
   color: var(--accentText);
 }
 /*  Komorebi-active-layout */
-.komorebi-active-layout {
-}
-.komorebi-active-layout .widget-container {
-}
 .komorebi-active-layout .label {
   padding-top: 1px;
   font-family: var(--specialFont);
@@ -815,12 +809,8 @@
   background-color: var(--background2);
 }
 /* Wallpapers-Widget */
-.wallpapers-widget {
-}
 .wallpapers-widget .icon {
   color: var(--text);
-}
-.wallpapers-widget .widget-container {
 }
 .wallpapers-gallery-window {
   margin: 16px;
@@ -836,8 +826,6 @@
   border: 1px solid var(--accent);
 }
 /* Systray */
-.systray {
-}
 /* Icon being dragged, we already apply some transparency to it so you don't need to use it */
 .systray .pinned-container.drop-target {
   background: var(--background);
@@ -1703,7 +1691,6 @@
 .audio-visualizer-widget .audio-visualizer-canvas {
   qproperty-fillbrush: var(--accent);
 }
-/* test port */
 /* traffic */
 .traffic-menu {
   background-color: var(--background);

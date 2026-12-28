@@ -1,5 +1,4 @@
 @import "yasb_colors.css";
-
 /* Root Variables */
 :root {
   --icons-font: "JetBrainsMono NFP", "JetBrainsMono Nerd Font Propo";
@@ -14,45 +13,7 @@
   --iconSize: 16px;
   --fontSizeLarge: 16px;
   --fontWeight: 600;
-
-  /*colors*/
-
-  /* Catppuccin Latte */
-  /* --background: #eff1f5;
-    --background2: #ccd0da;
-    --accent: #7c7f93;
-    --text: #4c4f69;
-    --accentText: #eff1f5;
-    --hover: #bcc0cc;
-    --mutedBG: #e6e9ef;
-    --border: #ccd0da;
-    --redFlash: #d20f39;
-    --subtext: #6c6f85; */
-
-  /* Catppuccin Frappé */
-  /* --background: #303446;
-    --background2: #414559;
-    --accent: #949cbb;
-    --text: #c6d0f5;
-    --accentText: #414559;
-    --hover: #51576d;
-    --mutedBG: #292c3c;
-    --border: #414559;
-    --redFlash: #e78284;
-    --subtext: #a5adce; */
-
-  /* Catppuccin Macchiato */
-  /* --background: #24273a;
-    --background2: #363a4f;
-    --accent: #939ab7;
-    --text: #cad3f5;
-    --accentText: #363a4f;
-    --hover: #494d64;
-    --mutedBG: #1e2030;
-    --border: #363a4f;
-    --redFlash: #ed8796;
-    --subtext: #a5adcb; */
-
+  /* colors */
   /* Catppuccin Mocha */
   --background: #1e1e2e;
   --background2: #313244;
@@ -64,7 +25,39 @@
   --border: #313244;
   --redFlash: #f38ba8;
   --subtext: #a6adc8;
-
+  /* Catppuccin Latte */
+  /* --background: #eff1f5;
+    --background2: #ccd0da;
+    --accent: #7c7f93;
+    --text: #4c4f69;
+    --accentText: #eff1f5;
+    --hover: #bcc0cc;
+    --mutedBG: #e6e9ef;
+    --border: #ccd0da;
+    --redFlash: #d20f39;
+    --subtext: #6c6f85; */
+  /* Catppuccin Frappé */
+  /* --background: #303446;
+    --background2: #414559;
+    --accent: #949cbb;
+    --text: #c6d0f5;
+    --accentText: #414559;
+    --hover: #51576d;
+    --mutedBG: #292c3c;
+    --border: #414559;
+    --redFlash: #e78284;
+    --subtext: #a5adce; */
+  /* Catppuccin Macchiato */
+  /* --background: #24273a;
+    --background2: #363a4f;
+    --accent: #939ab7;
+    --text: #cad3f5;
+    --accentText: #363a4f;
+    --hover: #494d64;
+    --mutedBG: #1e2030;
+    --border: #363a4f;
+    --redFlash: #ed8796;
+    --subtext: #a5adcb; */
   /* Gruvbox Material Dark Soft */
   /* --background: #32302F;
     --background2: #45403D;
@@ -76,7 +69,6 @@
     --border: #3C3836;
     --redFlash: #ea6962;
     --subtext: #928374; */
-
   /* Your Lie In April */
   /* --background: #223343;
     --background2: #314d6b;
@@ -88,7 +80,6 @@
     --border: #314d6b;
     --redFlash: #7b7193;
     --subtext: #a5adcb; */
-
   /* Sousou no Frieren */
   /* --background: #d4ddd0;
     --background2: #A1B99C;
@@ -100,7 +91,6 @@
     --border: #A1B99C;
     --redFlash: #6B8276;
     --subtext: #2B4E55; */
-
   /* Everforest Dark Soft */
   /* --background: #48584E;
     --background2: #5D6B66;
@@ -112,7 +102,6 @@
     --border: #5D6B66;
     --redFlash: #E59875;
     --subtext: #9AA79D; */
-
   /* Monochrome */
   /* --background: #18181b;
     --background2: #3f3f42;
@@ -124,7 +113,6 @@
     --border: #3f3f42;
     --redFlash: #e5e7eb;
     --subtext: #b2b2b2; */
-
   /* Tokyo Night */
   /* --background: #1a1b26;
     --background2: #414868;
@@ -136,7 +124,6 @@
     --border: #414868;
     --redFlash: #f7768e;
     --subtext: #9aa5ce; */
-
   /*  Monochrome Light */
   /* --background: #e5e7eb;
     --background2: #a4a4a4;
@@ -148,7 +135,6 @@
     --border: #a4a4a4;
     --redFlash: #18181b;
     --subtext: #4B565C; */
-
   /* MonochromeAccentDark */
   /* --background: #18181b;
     --background2: #3f3f42;
@@ -160,7 +146,6 @@
     --border: #3f3f42;
     --redFlash: #e5e7eb;
     --subtext: #e5e7eb; */
-
   /* MonochromeAccentLight */
   /* --background: #e5e7eb;
     --background2: #a4a4a4;
@@ -172,7 +157,6 @@
     --border: #a4a4a4;
     --redFlash: #18181b;
     --subtext: #4B565C; */
-
   /* Everforest Dark */
   /* --background: #2E383C;
     --background2: #374145;
@@ -184,7 +168,6 @@
     --border: #374145;
     --redFlash: #E59875;
     --subtext: #859289; */
-
   /* Nord */
   /* --background: #2e3440;
     --background2: #434c5e;
@@ -196,7 +179,6 @@
     --border: #434c5e;
     --redFlash: #bf616a;
     --subtext: #bdc2cd76; */
-
   /* Kanagawa */
   /* --background: #1F1F28;
     --background2: #727169;
@@ -209,7 +191,6 @@
     --redFlash: #C34043;
     --subtext: #C8C093; */
 }
-
 /* Global Defaults */
 * {
   font-size: var(--fontSize);
@@ -217,13 +198,11 @@
   font-family: var(--system-font);
   color: var(--text);
 }
-
 /* Bar */
 .yasb-bar {
   background-color: var(--background);
   padding: 0px 14px;
 }
-
 .yasb-bar.adaptive {
   -qproperty-railheight: 6;
   -qproperty-islandradius: 16;
@@ -233,29 +212,27 @@
   -qproperty-borderwidth: 1;
   -qproperty-bordercolor: var(--border);
 }
-
 /* Tooltip */
 .tooltip {
+  padding: 5px 10px;
+  margin-top: 4px;
   background-color: var(--background);
   border-radius: var(--border-radius);
-  color: var(--text);
-  padding: 5px 10px;
-  font-size: var(--fontSize);
-  font-family: var(--system-font);
-  font-weight: var(--fontWeight);
-  margin-top: 4px;
   border: 1px solid var(--border);
+  font-size: var(--fontSize);
+  font-weight: var(--fontWeight);
+  font-family: var(--system-font);
+  color: var(--text);
 }
-
 /* Context Menu */
 .context-menu,
 .context-menu .menu-checkbox {
+  padding: 4px 0px;
   background-color: var(--background);
   border-bottom: 1px solid var(--border);
-  padding: 4px 0px;
-  font-family: var(--system-font);
-  font-weight: var(--fontWeight);
   font-size: var(--fontSize);
+  font-weight: var(--fontWeight);
+  font-family: var(--system-font);
   color: var(--text);
 }
 .context-menu {
@@ -269,17 +246,17 @@
 }
 .context-menu::item,
 .context-menu .menu-checkbox {
-  background-color: transparent;
   padding: 6px 12px;
-  margin: 2px 6px;
+  background-color: transparent;
   border-radius: var(--border-radius);
+  margin: 2px 6px;
   min-width: 100px;
 }
 .context-menu::item:selected,
 .context-menu .menu-checkbox:hover {
   background-color: var(--hover);
-  color: var(--text);
   border-radius: var(--border-radius3);
+  color: var(--text);
 }
 .context-menu::separator {
   height: 1px;
@@ -287,17 +264,17 @@
   margin: 4px 8px;
 }
 .context-menu::item:disabled {
-  color: #666666;
   background-color: transparent;
+  color: var(--subtext);
 }
 .context-menu .menu-checkbox .checkbox {
-  border: none;
-  padding: 8px 16px;
-  font-size: var(--fontSize);
   margin: 0;
-  color: var(--text);
-  font-family: var(--system-font);
+  padding: 8px 16px;
+  border: none;
+  font-size: var(--fontSize);
   font-weight: var(--fontWeight);
+  font-family: var(--system-font);
+  color: var(--text);
 }
 .context-menu .submenu::item:disabled {
   margin: 0;
@@ -323,92 +300,82 @@
 .context-menu .menu-checkbox .checkbox:focus {
   outline: none;
 }
-
 /* Base Widget Styles */
 .widget {
+  margin: 1px 2px;
   padding-left: 6px;
   padding-right: 6px;
-  margin: 1px 2px;
   border-radius: var(--border-radius);
   border: 0px solid var(--border);
 }
-
 .widget .icon {
   font-size: var(--iconSize);
   font-weight: var(--fontWeight);
-  color: var(--text);
   font-family: var(--icons-font-fallback);
-}
-
-.widget .label {
   color: var(--text);
-  font-weight: var(--fontWeight);
-  padding-bottom: 2px;
 }
-
+.widget .label {
+  padding-bottom: 2px;
+  font-weight: var(--fontWeight);
+  color: var(--text);
+}
 /* Home Menu */
 .home-widget .icon {
-  font-family: var(--icons-font);
+  padding-bottom: 1px;
   font-size: var(--fontSize);
   font-weight: bold;
+  font-family: var(--icons-font);
   color: var(--text);
-  padding-bottom: 1px;
 }
-
 .home-menu {
-  background-color: var(--background);
-  border: 1px solid var(--border);
-  border-radius: var(--border-radius);
   margin-top: 3px;
+  background-color: var(--background);
+  border-radius: var(--border-radius);
+  border: 1px solid var(--border);
 }
 .home-menu .menu-item {
-  color: var(--text);
-  padding: 10px 48px 10px 16px;
-  font-family: var(--system-font);
-  font-weight: var(--fontWeight);
   margin-top: 0;
+  padding: 10px 48px 10px 16px;
+  font-weight: var(--fontWeight);
+  font-family: var(--system-font);
+  color: var(--text);
 }
 .home-menu .menu-item:hover {
-  background-color: var(--hover);
-  color: var(--text);
-  border-radius: var(--border-radius3);
   margin-left: 4px;
   margin-right: 4px;
   margin-top: 7px;
   margin-bottom: 4px;
+  background-color: var(--hover);
+  border-radius: var(--border-radius3);
+  color: var(--text);
 }
 .home-menu .separator {
+  margin: 2px 0;
   height: 1px;
   min-height: 1px;
   max-height: 1px;
   background-color: var(--border);
   border: none;
-  margin: 2px 0;
 }
-
 /* Clock */
-
 .clock-widget .widget-container {
-  background-color: var(--background);
-  border: 0px solid var(--accent);
-  border-radius: var(--border-radius2);
   margin: 1px 1px;
   padding: 2 4px;
+  background-color: var(--background);
+  border-radius: var(--border-radius2);
+  border: 0px solid var(--accent);
 }
-
 .clock-widget .label {
-  color: var(--text);
   margin: 0 2px;
+  color: var(--text);
 }
-
 .clock-widget {
   padding: 2 2px;
 }
-
 .clock-widget .icon.alarm {
-  color: var(--text);
   padding-left: 4px;
   padding-right: 4px;
+  color: var(--text);
 }
 .clock-popup.alarm,
 .clock-popup.timer,
@@ -420,19 +387,19 @@
 }
 .clock-popup.calendar .calendar-table,
 .clock-popup.calendar .calendar-table::item {
-  background-color: var(--background);
-  color: var(--text);
-  font-family: var(--system-font);
   margin: 0;
   padding: 0;
-  border: none;
   outline: none;
+  background-color: var(--background);
+  border: none;
+  font-family: var(--system-font);
+  color: var(--text);
 }
 .clock-popup.calendar .calendar-table::item:selected {
-  color: var(--accentText);
-  font-weight: bold;
   background-color: var(--accent);
   border-radius: 12px;
+  font-weight: bold;
+  color: var(--accentText);
 }
 .clock-popup.calendar .day-label {
   margin-top: 20px;
@@ -441,8 +408,8 @@
 .clock-popup.calendar .month-label,
 .clock-popup.calendar .year-label,
 .clock-popup.calendar .date-label {
-  font-family: var(--system-font);
   font-size: var(--iconSize);
+  font-family: var(--system-font);
   font-weight: 700;
   min-width: 180px;
   max-width: 180px;
@@ -454,9 +421,9 @@
   font-weight: normal;
 }
 .clock-popup.calendar .date-label {
+  margin-top: -20px;
   font-size: 88px;
   font-weight: 900;
-  margin-top: -20px;
 }
 .clock-popup.timer .clock-popup-container,
 .clock-popup.alarm .clock-popup-container {
@@ -472,28 +439,28 @@
 }
 .clock-popup .clock-label-timer {
   font-size: 13px;
-  font-family: var(--system-font);
   font-weight: var(--fontWeight);
+  font-family: var(--system-font);
 }
 .clock-popup .clock-input-time {
-  font-size: 48px;
   background-color: var(--background);
   border: none;
-  font-family: var(--system-font);
+  font-size: 48px;
   font-weight: var(--fontWeight);
+  font-family: var(--system-font);
 }
 .clock-popup .clock-input-time.colon {
   padding-bottom: 8px;
 }
 .clock-popup .button {
-  border-radius: 4px;
-  font-family: var(--system-font);
-  font-weight: var(--fontWeight);
-  font-size: 13px;
-  min-height: 28px;
-  min-width: 64px;
   margin: 4px 0;
   background-color: var(--background2);
+  border-radius: 4px;
+  font-size: 13px;
+  font-weight: var(--fontWeight);
+  font-family: var(--system-font);
+  min-height: 28px;
+  min-width: 64px;
 }
 .clock-popup .button.save,
 .clock-popup .button.start,
@@ -503,9 +470,9 @@
 }
 .clock-popup .button.save,
 .clock-popup .button.start {
+  margin-right: 8px;
   background-color: var(--background2);
   color: var(--text);
-  margin-right: 8px;
 }
 .clock-popup .button.save:hover,
 .clock-popup .button.start:hover {
@@ -544,15 +511,15 @@
   color: var(--text);
 }
 .clock-popup .alarm-input-title {
-  font-size: 14px;
-  font-family: var(--system-font);
-  font-weight: var(--fontWeight);
-  color: var(--subtext);
-  background-color: var(--background2);
-  border: 1px solid transparent;
-  border-radius: 4px;
-  padding: 4px 8px;
   margin-top: 8px;
+  padding: 4px 8px;
+  background-color: var(--background2);
+  border-radius: 4px;
+  border: 1px solid transparent;
+  font-size: 14px;
+  font-weight: var(--fontWeight);
+  font-family: var(--system-font);
+  color: var(--subtext);
   outline: none;
   min-width: 300px;
 }
@@ -560,128 +527,119 @@
   border: 1px solid var(--accent);
 }
 .active-alarm-window {
+  padding: 32px;
   background-color: var(--background);
+  border-radius: var(--border-radius);
   max-width: 500px;
   min-width: 500px;
-  padding: 32px;
-  border-radius: var(--border-radius);
 }
 .active-alarm-window .alarm-title-icon {
+  margin-bottom: 16px;
   font-size: 88px;
   color: var(--text);
-  margin-bottom: 16px;
 }
 .active-alarm-window .alarm-title {
   font-size: 24px;
-  font-family: var(--system-font);
   font-weight: var(--fontWeight);
+  font-family: var(--system-font);
   color: var(--text);
   max-width: 500px;
   min-width: 500px;
 }
 .active-alarm-window .alarm-info {
-  font-size: var(--iconSize);
-  font-family: var(--system-font);
-  font-weight: var(--fontWeight);
-  color: var(--text);
   margin-bottom: 32px;
+  font-size: var(--iconSize);
+  font-weight: var(--fontWeight);
+  font-family: var(--system-font);
+  color: var(--text);
 }
 .active-alarm-window .button {
-  border-radius: 4px;
-  font-family: var(--system-font);
-  font-weight: var(--fontWeight);
-  font-size: 13px;
-  min-height: 36px;
-  min-width: 100px;
   margin: 0 4px;
   background-color: var(--background2);
+  border-radius: 4px;
+  font-size: 13px;
+  font-weight: var(--fontWeight);
+  font-family: var(--system-font);
+  min-height: 36px;
+  min-width: 100px;
 }
 .active-alarm-window .button:hover {
   background-color: var(--hover);
 }
-
 /* Power Menu */
-
 .power-menu-compact {
-  min-width: 260px;
+  margin-right: 14px;
   background-color: var(--background);
   border-radius: var(--border-radius);
-  margin-right: 14px;
   border: 1px solid var(--border);
+  min-width: 260px;
 }
 .power-menu-compact .profile-info {
   padding: 24px 14px 24px 0;
 }
 .power-menu-compact .profile-info .profile-username {
+  margin-top: 4px;
   font-size: var(--iconSize);
   font-weight: var(--fontWeight);
-  color: var(--text);
   font-family: var(--system-font);
-  margin-top: 4px;
+  color: var(--text);
 }
-
 .power-menu-widget .icon {
   color: var(--text);
 }
-
 .power-menu-compact .profile-info .profile-account-type {
-  font-size: var(--fontSize);
-  color: var(--accentText);
-  font-weight: var(--fontWeight);
   margin-top: 8px;
-  font-family: var(--system-font);
-  background-color: var(--accent);
   padding: 2px 6px 3px 6px;
+  background-color: var(--accent);
   border-radius: var(--border-radius2);
-}
-
-.power-menu-compact .profile-info .profile-email {
   font-size: var(--fontSize);
-  color: transparent;
-  margin-top: -10px;
-  font-family: var(--system-font);
-}
-
-.power-menu-compact .manage-accounts {
-  font-size: var(--fontSize);
-  background-color: var(--background2);
-  font-family: var(--system-font);
   font-weight: var(--fontWeight);
-  padding: 3px 12px 4px 12px;
-  color: var(--text);
+  font-family: var(--system-font);
+  color: var(--accentText);
+}
+.power-menu-compact .profile-info .profile-email {
+  margin-top: -10px;
+  font-size: var(--fontSize);
+  font-family: var(--system-font);
+  color: transparent;
+}
+.power-menu-compact .manage-accounts {
   margin-top: 0px;
+  padding: 3px 12px 4px 12px;
+  background-color: var(--background2);
   border-radius: 4px;
   border: 0px solid var(--border);
+  font-size: var(--fontSize);
+  font-weight: var(--fontWeight);
+  font-family: var(--system-font);
+  color: var(--text);
 }
-
 .power-menu-compact .manage-accounts:hover {
   background-color: var(--accent);
   color: var(--accentText);
 }
-
 .power-menu-compact .buttons {
   margin: 0 26px 12px 12px;
-  border-radius: var(--border-radius);
   background-color: transparent;
+  border-radius: var(--border-radius);
   border: none;
 }
 .power-menu-compact .button {
-  padding: 8px 16px;
   margin: 2px;
+  padding: 8px 16px;
   background-color: var(--background2);
+  border-radius: var(--border-radius);
   /* border: 1px solid var(--border); */
   color: var(--background2);
-  border-radius: var(--border-radius);
 }
 .power-menu-compact .button.hover {
   background-color: var(--accent);
 }
-
 .power-menu-compact .button .icon {
+  padding-right: 10px;
   font-size: var(--iconSize);
   font-weight: var(--fontWeight);
   color: var(--text);
-  padding-right: 10px;
   min-width: 20px;
 }
 .power-menu-compact .button .label {
@@ -694,39 +652,35 @@
 .power-menu-compact .label.hover {
   color: var(--accentText);
 }
-
 /* Volume */
-
 .volume-widget .icon {
-  color: var(--text);
-  font-family: var(--icons-font-fallback);
   padding-right: 5px;
   padding-top: 1px;
+  font-family: var(--icons-font-fallback);
+  color: var(--text);
 }
 .audio-menu {
   background-color: var(--background);
+  border-radius: var(--border-radius);
   border: 1px solid var(--border);
   min-width: 300px;
   max-width: 300px;
-  border-radius: var(--border-radius);
 }
-
 .volume-widget .label {
   padding-top: 1px;
 }
-
 /* System volume */
 .audio-menu .system-volume-container .volume-slider {
   border: none;
 }
 /* Device list styles */
 .audio-menu .audio-container .device {
-  background-color: transparent;
-  border: none;
-  padding: 6px 8px 6px 4px;
   margin: 2px 0;
-  font-size: var(--fontSize);
+  padding: 6px 8px 6px 4px;
+  background-color: transparent;
   border-radius: var(--border-radius2);
+  border: none;
+  font-size: var(--fontSize);
 }
 .audio-menu .audio-container .device.selected {
   background-color: var(--background2);
@@ -736,23 +690,21 @@
   background-color: var(--hover);
   color: var(--text);
 }
-
 .audio-menu .audio-container .device.selected:hover {
   background-color: var(--hover);
   color: var(--text);
 }
-
 /* Toggle button for application volumes (if is enabled) */
 .audio-menu .toggle-apps {
-  background-color: transparent;
-  border: none;
-  padding: 0;
   margin: 0;
+  padding: 0;
+  background-color: transparent;
+  border-radius: 4px;
+  border: none;
   min-height: 24px;
   min-width: 24px;
-  border-radius: 4px;
-  font-family: var(--icons-font);
   font-size: var(--iconSize);
+  font-family: var(--icons-font);
   color: var(--text);
 }
 .audio-menu .toggle-apps.expanded {
@@ -763,54 +715,48 @@
 }
 /* Container for application volumes (if is enabled) */
 .audio-menu .apps-container {
-  padding: 8px;
   margin-top: 10px;
-  border-radius: 8px;
+  padding: 8px;
   background-color: var(--background);
+  border-radius: 8px;
 }
 .audio-menu .apps-container .app-volume .app-icon-container {
+  margin-right: 8px;
+  border-radius: var(--border-radius);
   min-width: 40px;
   min-height: 40px;
   max-width: 40px;
   max-height: 40px;
-  border-radius: var(--border-radius);
-  margin-right: 8px;
 }
 .audio-menu .apps-container .app-volume .app-icon-container:hover {
   background-color: var(--hover);
 }
-
 /* Active Windows Title */
 .active-window-widget .icon {
   padding-right: 4px;
   padding-bottom: 0;
   color: var(--text);
 }
-
 /* Separator_widget */
 .separator-widget .widget-container .label {
-  color: var(--text);
   margin-left: -1px;
   margin-right: -1px;
+  color: var(--text);
 }
-
 /* Komorebi Workspaces */
-/*Style for widget.*/
+/* Style for widget. */
 .komorebi-workspaces {
   padding: 0px 4px;
   border: 0px solid var(--border);
 }
-
-/*Style for widget container.*/
+/* Style for widget container. */
 .komorebi-workspaces .widget-container {
 }
-
-/*Style for buttons.*/
+/* Style for buttons. */
 .komorebi-workspaces .ws-btn {
   border: none;
 }
-
-/*Style for buttons which contain window and are not empty.*/
+/* Style for buttons which contain window and are not empty. */
 .komorebi-workspaces .ws-btn.populated {
   padding-left: 8;
   padding-right: 8;
@@ -818,28 +764,25 @@
   border-radius: var(--border-radius2);
   color: var(--text);
 }
-
-/*Style for the active workspace button.*/
+/* Style for the active workspace button. */
 .komorebi-workspaces .ws-btn.active {
   padding-left: 8;
   padding-right: 8;
+  padding-top: 3px;
+  padding-bottom: 3px;
   background-color: var(--accent);
   border-radius: var(--border-radius2);
   color: var(--accentText);
-  padding-top: 3px;
-  padding-bottom: 3px;
 }
-
-/* Komorebi-active-layout */
+/*  Komorebi-active-layout */
 .komorebi-active-layout {
 }
 .komorebi-active-layout .widget-container {
 }
 .komorebi-active-layout .label {
-  font-family: var(--specialFont);
   padding-top: 1px;
+  font-family: var(--specialFont);
 }
-
 /* Komorebi-layout-menu */
 .komorebi-layout-menu {
   background-color: var(--background);
@@ -847,141 +790,128 @@
   border: 1px solid var(--border);
 }
 .komorebi-layout-menu .menu-item {
+  margin: 2px 2px;
   padding: 8px 16px;
   font-size: var(--fontSize);
-  color: var(--text);
   font-weight: var(--fontWeight);
-  margin: 2px 2px;
+  color: var(--text);
 }
 .komorebi-layout-menu .menu-item-icon {
-  color: var(--text);
   font-size: var(--iconSize);
+  color: var(--text);
 }
 .komorebi-layout-menu .menu-item-text {
-  font-family: var(--system-font);
   padding-left: 4px;
   font-size: var(--fontSize);
+  font-family: var(--system-font);
 }
-
 .komorebi-layout-menu .menu-item:hover {
+  margin: 4px 4px;
   background-color: var(--hover);
   border-radius: var(--border-radius3);
-  margin: 4px 4px;
 }
-
 .komorebi-layout-menu .separator {
   max-height: 1px;
   background-color: var(--background2);
 }
-
 /* Wallpapers-Widget */
 .wallpapers-widget {
 }
-
 .wallpapers-widget .icon {
   color: var(--text);
 }
-
 .wallpapers-widget .widget-container {
 }
 .wallpapers-gallery-window {
-  background-color: var(--background);
   margin: 16px;
+  background-color: var(--background);
   border-radius: var(--border-radius);
   border: 1px solid var(--border);
 }
 .wallpapers-gallery-image {
-  border: 2px solid var(--border);
   border-radius: var(--border-radiusWallpapers);
+  border: 2px solid var(--border);
 }
 .wallpapers-gallery-image:hover {
   border: 1px solid var(--accent);
 }
-
 /* Systray */
 .systray {
 }
-
 /* Icon being dragged, we already apply some transparency to it so you don't need to use it */
-
 .systray .pinned-container.drop-target {
   background: var(--background);
 }
 .systray .unpinned-visibility-btn {
   border-radius: 4px;
+  border: none;
   height: 20px;
   width: 16px;
-  border: none;
   outline: none;
   font-family: var(--icons-font);
   font-size: var(--iconSize);
   color: var(--text);
 }
-
 .systray-popup {
-  background-color: var(--background);
   padding: 4px;
+  background-color: var(--background);
   border-radius: var(--border-radius);
   border: 1px solid var(--border);
 }
 .systray-popup .button {
-  padding: 10px;
   margin: 0;
-  border: 0;
+  padding: 10px;
   border-radius: 6px;
+  border: 0;
 }
 .systray-popup .button:hover {
   background-color: var(--hover);
   border-radius: var(--border-radius3);
 }
-
 /* notification-widget */
 .notification-widget .icon {
   color: var(--text);
 }
-
 /* Media-Widget-Popup */
-
 .media-widget .label,
 .media-widget .label.alt {
   max-width: 200px;
   min-width: 200px;
   width: 200px;
 }
-
 .media-menu {
   min-width: 440px;
   max-width: 440px;
   background-color: var(--background);
-  border: 1px solid var(--border);
   border-radius: var(--border-radius);
+  border: 1px solid var(--border);
 }
 .media-menu .title,
 .media-menu .artist,
 .media-menu .source {
+  margin-left: 10px;
   font-size: 14px;
   font-weight: var(--fontWeight);
-  margin-left: 10px;
   font-family: var(--system-font);
   color: var(--text);
 }
 .media-menu .artist {
+  margin-top: 0px;
   font-size: 13px;
   color: var(--subtext);
-  margin-top: 0px;
 }
 .media-menu .source {
-  font-size: 11px;
-  color: var(--accentText);
-  border-radius: 3px;
-  background-color: var(--accent);
+  margin-top: 10px;
   padding: 2px 4px;
+  background-color: var(--accent);
+  border-radius: 3px;
+  font-size: 11px;
   font-weight: var(--fontWeight);
   font-family: var(--system-font);
-  margin-top: 10px;
+  color: var(--accentText);
 }
-/* The source class name is the same as what you see in the media widget; just replace spaces with dashes and convert it to lowercase.
-Example: "Windows Media" becomes "windows-media" */
+/* The source class name is the same as what you see in the media widget; just replace spaces with dashes and convert it to lowercase. */
+/* Example: "Windows Media" becomes "windows-media" */
 .media-menu .source.aimp {
   background-color: #6f42c1;
   color: #ffffff;
@@ -1058,41 +988,38 @@ Example: "Windows Media" becomes "windows-media" */
   background-color: #2ecc71;
   color: #000000;
 }
-
 .media-menu .btn {
-  font-family: var(--icons-font);
+  margin: 10px 2px 0px 2px;
+  background-color: var(--accent);
+  border-radius: 20px;
   font-size: 14px;
   font-weight: var(--fontWeight);
-  margin: 10px 2px 0px 2px;
+  font-family: var(--icons-font);
+  color: var(--accentText);
   min-width: 40px;
   max-width: 40px;
   min-height: 40px;
   max-height: 40px;
-  border-radius: 20px;
-  color: var(--accentText);
-  background-color: var(--accent);
 }
 .media-menu .btn.prev {
   margin-left: 10px;
 }
 .media-menu .btn:hover {
-  color: var(--accentText);
   background-color: var(--hover);
+  color: var(--accentText);
 }
 .media-menu .btn.play {
   font-size: 20px;
 }
-
 .media-menu .btn.disabled {
   background-color: var(--background2);
   color: var(--text);
 }
-
 .media-menu .playback-time {
+  margin-top: 20px;
   font-size: 13px;
   font-family: var(--system-font);
   color: var(--subtext);
-  margin-top: 20px;
   min-width: 100px;
 }
 .media-menu .progress-slider {
@@ -1101,95 +1028,90 @@ Example: "Windows Media" becomes "windows-media" */
   border-radius: 3px;
 }
 .media-menu .progress-slider::groove {
-  background: transparent;
   height: 2px;
-  border-radius: 3px;
+  background: transparent;
   background: var(--background2);
+  border-radius: 3px;
 }
 .media-menu .progress-slider::groove:hover {
-  background: transparent;
   height: 6px;
-  border-radius: 3px;
+  background: transparent;
   background: var(--background2);
+  border-radius: 3px;
 }
 .media-menu .progress-slider::sub-page {
   background: var(--accent);
   border-radius: 3px;
   height: 4px;
 }
-
 /* Language-Widget */
 .language-menu {
   background-color: var(--background);
-  min-width: 300px;
-  border: 1px solid var(--border);
   border-radius: var(--border-radius);
+  border: 1px solid var(--border);
+  min-width: 300px;
 }
 .language-menu .header {
-  color: transparent;
   padding-bottom: -12px;
+  color: transparent;
 }
 .language-menu .footer {
-  color: transparent;
   padding-top: -12px;
+  color: transparent;
 }
-
 .language-menu .language-item {
-  padding: 6px 12px;
   margin: 2px 4px;
+  padding: 6px 12px;
   border-radius: var(--border-radius);
 }
 .language-menu .language-item.active {
   background-color: var(--background2);
   border-radius: 4px;
-  color: var(--text);
   border-radius: var(--border-radius3);
+  color: var(--text);
 }
 .language-menu .language-item:hover {
   background-color: var(--hover);
-  color: var(--text);
   border-radius: var(--border-radius3);
+  color: var(--text);
 }
 .language-menu .language-item.active:hover {
   background-color: var(--hover);
   border-radius: var(--border-radius3);
 }
 .language-menu .language-item .code {
-  font-weight: 900;
   font-size: 14px;
+  font-weight: 900;
   min-width: 40px;
   text-transform: uppercase;
 }
 .language-menu .language-item .icon {
-  font-size: var(--iconSize);
   margin-right: 8px;
+  font-size: var(--iconSize);
   color: var(--text);
 }
 .language-menu .language-item .name {
+  font-size: 14px;
   font-weight: var(--fontWeight);
   font-family: var(--system-font);
-  font-size: 14px;
 }
 .language-menu .language-item .layout {
+  font-size: var(--fontSize);
   font-weight: var(--fontWeight);
   font-family: var(--system-font);
-  font-size: var(--fontSize);
 }
-
 /* Launcher */
 /* Quick Launch Widget */
 .quick-launch-widget .icon {
-  font-size: var(--fontSize);
   padding: 0 4px;
+  font-size: var(--fontSize);
   color: var(--text);
 }
-
 /* Quick Launch Popup - main window */
-
 .quick-launch-popup .container {
   background-color: var(--background);
-  border: 1px solid var(--border);
   border-radius: var(--border-radius);
+  border: 1px solid var(--border);
 }
 /* Search bar container */
 .quick-launch-popup .search {
@@ -1202,73 +1124,72 @@ Example: "Windows Media" becomes "windows-media" */
   color: var(--accent);
 }
 .quick-launch-popup .search .search-icon {
-  font-family: var(--icons-font);
-  font-size: 18px;
-  color: var(--text);
   padding-right: 8px;
+  font-size: 18px;
+  font-family: var(--icons-font);
+  color: var(--text);
   min-width: 18px;
 }
 .quick-launch-popup .search .search-submit-icon {
-  font-family: var(--icons-font);
   font-size: 18px;
+  font-family: var(--icons-font);
   color: var(--text);
   min-width: 18px;
 }
 .quick-launch-popup .search .search-input {
+  padding: 4px 0;
   background: transparent;
   border: none;
-  color: var(--text);
   font-size: var(--iconSize);
-  font-family: var(--system-font);
   font-weight: var(--fontWeight);
-  padding: 4px 0;
+  font-family: var(--system-font);
+  color: var(--text);
 }
 /* Search prefix styling (e.g., ">" for commands) */
 .quick-launch-popup .search .prefix {
-  background: var(--accent);
-  border-radius: 6px;
-  color: var(--accentText);
-  padding: 0px 8px 0px 8px;
   margin-top: 2px;
   margin-right: 4px;
+  padding: 0px 8px 0px 8px;
+  background: var(--accent);
+  border-radius: 6px;
   font-size: 13px;
   font-weight: var(--fontWeight);
   font-family: var(--system-font);
+  color: var(--accentText);
   max-height: 28px;
 }
-
 /* Results list */
 .quick-launch-popup .results {
-  background: transparent;
   padding: 8px;
+  background: transparent;
 }
 /* Individual result item here you can set font size for title */
 .quick-launch-popup .results-list-view {
   font-size: var(--fontSizeLarge);
-  font-family: var(--system-font);
   font-weight: var(--fontWeight);
+  font-family: var(--system-font);
   color: var(--text);
 }
 .quick-launch-popup .results-list-view .description {
-  color: var(--subtext);
   font-size: 11px;
-  font-family: var(--system-font);
   font-weight: var(--fontWeight);
+  font-family: var(--system-font);
+  color: var(--subtext);
 }
 .quick-launch-popup .results-list-view .separator {
-  color: var(--subtext);
-  font-size: 13px;
-  font-family: var(--system-font);
-  font-weight: var(--fontWeight);
   padding: 4px 0 4px 12px;
+  font-size: 13px;
+  font-weight: var(--fontWeight);
+  font-family: var(--system-font);
+  color: var(--subtext);
 }
 /* Result item hover and selected states */
 .quick-launch-popup .results-list-view::item {
-  padding: 10px;
   margin-top: 4px;
-  border-radius: var(--border-radius);
   margin-left: 4px;
   margin-right: 4px;
+  padding: 10px;
+  border-radius: var(--border-radius);
 }
 .quick-launch-popup .results-list-view::item:hover {
   background-color: var(--hover);
@@ -1277,46 +1198,39 @@ Example: "Windows Media" becomes "windows-media" */
   background-color: var(--background2);
   border-radius: var(--border-radius);
 }
-
 .quick-launch-popup .results-list-view::item:selected:hover {
   background-color: var(--hover);
 }
-
 /* Empty state when no results found */
 .quick-launch-popup .results-empty-text {
+  padding-top: 8px;
   font-size: 24px;
   font-family: var(--system-font);
   color: var(--text);
-  padding-top: 8px;
 }
-
 /* CPU widget */
 .cpu-widget .widget-container .icon {
-  color: var(--text);
   padding-bottom: 1px;
+  color: var(--text);
 }
-
 .cpu-widget .widget-container .label {
   padding-left: 4px;
 }
 .cpu-widget .widget-container .label.alt {
   padding-left: 4px;
 }
-
 .cpu-widget {
   border: none;
 }
-
 .cpu-popup {
   background-color: var(--background);
-  min-width: 400px;
-  border: 1px solid var(--border);
   border-radius: var(--border-radius);
+  border: 1px solid var(--border);
+  min-width: 400px;
 }
-
 .cpu-popup .header {
-  background: transparent;
   padding: 12px 16px;
+  background: transparent;
   color: var(--text);
 }
 .cpu-popup .header .text {
@@ -1325,10 +1239,10 @@ Example: "Windows Media" becomes "windows-media" */
   color: var(--text);
 }
 .cpu-popup .header .pin-btn {
-  font-size: var(--fontSize);
-  background: transparent;
-  font-family: "Segoe Fluent Icons";
   padding: 6px;
+  background: transparent;
+  font-size: var(--fontSize);
+  font-family: "Segoe Fluent Icons";
   color: var(--text);
 }
 .cpu-popup .header .pin-btn:hover {
@@ -1349,38 +1263,37 @@ Example: "Windows Media" becomes "windows-media" */
   color: var(--background2); /* set the grid line color */
 }
 .cpu-popup .graph-title {
-  font-size: 12px;
-  color: var(--text);
-  font-family: "Segoe UI";
   padding: 0px 0px 4px 14px;
+  font-size: 12px;
+  font-family: "Segoe UI";
+  color: var(--text);
 }
 /* Stats grid */
 .cpu-popup .stats {
-  background: transparent;
   padding: 16px;
+  background: transparent;
 }
 .cpu-popup .stats .stat-item {
-  background-color: var(--background2);
-  border: 1px solid var(--border);
-  border-radius: var(--border-radius);
-  padding: 8px 12px;
   margin: 8px;
+  padding: 8px 12px;
+  background-color: var(--background2);
+  border-radius: var(--border-radius);
+  border: 1px solid var(--border);
 }
 .cpu-popup .stats .stat-label {
-  font-size: 13px;
-  color: var(--text);
-  font-family: var(--system-font);
-  font-weight: 400;
   padding: 6px 4px 2px 4px;
+  font-size: 13px;
+  font-weight: 400;
+  font-family: var(--system-font);
+  color: var(--text);
 }
 .cpu-popup .stats .stat-value {
+  padding: 0 4px 12px 4px;
   font-size: 20px;
   font-weight: 700;
-  color: var(--subtext);
   font-family: var(--system-font);
-  padding: 0 4px 12px 4px;
+  color: var(--subtext);
 }
-
 /* Memory widget */
 .memory-widget .widget-container .label {
   padding-left: 4px;
@@ -1389,24 +1302,21 @@ Example: "Windows Media" becomes "windows-media" */
   padding-left: 4px;
 }
 .memory-widget .widget-container .icon {
-  color: var(--text);
   padding-bottom: 1px;
+  color: var(--text);
 }
-
 .memory-widget {
   border: none;
 }
-
 .memory-popup {
   background-color: var(--background);
-  min-width: 400px;
-  border: 1px solid var(--border);
   border-radius: var(--border-radius);
+  border: 1px solid var(--border);
+  min-width: 400px;
 }
-
 .memory-popup .header {
-  background: transparent;
   padding: 12px 16px;
+  background: transparent;
 }
 .memory-popup .header .text {
   font-size: 16px;
@@ -1414,11 +1324,11 @@ Example: "Windows Media" becomes "windows-media" */
   color: var(--text);
 }
 .memory-popup .header .pin-btn {
-  font-size: 14px;
-  background: transparent;
-  font-family: "Segoe Fluent Icons";
-  border: none;
   padding: 6px;
+  background: transparent;
+  border: none;
+  font-size: 14px;
+  font-family: "Segoe Fluent Icons";
   color: var(--text);
 }
 .memory-popup .header .pin-btn:hover {
@@ -1439,78 +1349,71 @@ Example: "Windows Media" becomes "windows-media" */
   color: var(--background2); /* set the grid line color */
 }
 .memory-popup .graph-title {
-  font-size: 12px;
-  color: var(--text);
-  font-family: "Segoe UI";
   padding: 0px 0px 4px 14px;
+  font-size: 12px;
+  font-family: "Segoe UI";
+  color: var(--text);
 }
 /* Stats grid */
 .memory-popup .stats {
-  background: transparent;
   padding: 16px;
+  background: transparent;
 }
 .memory-popup .stats .stat-item {
-  background-color: var(--background2);
-  border: 1px solid var(--border);
-  border-radius: var(--border-radius);
-  padding: 8px 12px;
   margin: 8px;
+  padding: 8px 12px;
+  background-color: var(--background2);
+  border-radius: var(--border-radius);
+  border: 1px solid var(--border);
 }
 .memory-popup .stats .stat-label {
-  font-size: 13px;
-  color: var(--text);
-  font-family: var(--system-font);
-  font-weight: 400;
   padding: 6px 4px 2px 4px;
+  font-size: 13px;
+  font-weight: 400;
+  font-family: var(--system-font);
+  color: var(--text);
 }
 .memory-popup .stats .stat-value {
+  padding: 0 4px 12px 4px;
   font-size: 20px;
   font-weight: 700;
-  color: var(--subtext);
   font-family: var(--system-font);
-  padding: 0 4px 12px 4px;
+  color: var(--subtext);
 }
-
 /* Grouper sysInfo*/
 .systeminfo-grouper .container {
   /* The name of the css class is the name given in the config */
   background-color: transparent;
 }
-
 .systeminfo-grouper .grouper-button {
-  font-size: var(--iconSize);
-  color: var(--text);
   border: none;
+  font-size: var(--iconSize);
   font-family: var(--icons-font);
+  color: var(--text);
 }
-
 .systeminfo-grouper .grouper-button:hover {
   color: var(--accent);
 }
-
 /* Control_Center */
 /* POPUP WINDOW */
-
 .control-center-widget .icon {
-  color: var(--text);
-  font-family: var(--icons-font);
   font-size: var(--iconSize);
+  font-family: var(--icons-font);
+  color: var(--text);
 }
-
 .control-center-menu {
   background: var(--background);
-  min-width: 360px;
-  border: 1px solid var(--border);
   border-radius: var(--border-radius);
+  border: 1px solid var(--border);
+  min-width: 360px;
 }
-
 /* SECTIONS */
-/* Left and right padding of 12 px + 4 px margin for quick action and power plan,
-which is 16 pixels same as the other sections. */
+/* Left and right padding of 12 px + 4 px margin for quick action and power plan, */
+/* which is 16 pixels same as the other sections. */
 .control-center-menu .section {
-  background: transparent;
   margin: 0;
   padding: 16px 12px;
+  background: transparent;
   border: none;
 }
 /* We dont want a padding at the bottom of the first section. */
@@ -1520,7 +1423,6 @@ which is 16 pixels same as the other sections. */
 .control-center-menu .section.sliders {
   padding: 16px;
 }
-
 /* SHARED SEGOE FLUENT ICONS */
 .control-center-menu .section.system-controls .button,
 .control-center-menu .section.quick-actions .button .icon,
@@ -1532,7 +1434,6 @@ which is 16 pixels same as the other sections. */
   font-family: "Segoe Fluent Icons";
   font-weight: 400;
 }
-
 /* SHARED HOVER & TRANSITION TRANSITIONS */
 .control-center-menu .section.quick-actions .button .icon,
 .control-center-menu .section.system-controls .button,
@@ -1545,7 +1446,6 @@ which is 16 pixels same as the other sections. */
     opacity 0.08s;
   opacity: 1;
 }
-
 /* SHARED CLICKED / PRESSED STATES */
 .control-center-menu .section.system-controls .button:clicked,
 .control-center-menu .section.system-controls .button:pressed,
@@ -1561,7 +1461,6 @@ which is 16 pixels same as the other sections. */
 .control-center-menu .section.media .button:pressed {
   opacity: 0.5;
 }
-
 /* SHARED DISABLED STATES */
 .control-center-menu .section.quick-actions .button.disabled .title,
 .control-center-menu .section.quick-actions .button.disabled .icon,
@@ -1570,15 +1469,14 @@ which is 16 pixels same as the other sections. */
 .control-center-menu .section.media .button.disabled:hover {
   opacity: 0.5;
 }
-
 /* SYSTEM CONTROLS */
 .control-center-menu .section.system-controls .button {
-  background-color: var(--accent);
-  border-radius: 16px;
   min-height: 32px;
   max-height: 32px;
   min-width: 32px;
   max-width: 32px;
+  background-color: var(--accent);
+  border-radius: 16px;
   font-size: 14px;
   color: var(--accentText);
   transition:
@@ -1588,17 +1486,16 @@ which is 16 pixels same as the other sections. */
 .control-center-menu .section.system-controls .button:hover {
   background-color: var(--redFlash);
 }
-
 /* QUICK ACTIONS */
 .control-center-menu .section.quick-actions .button {
   margin: 0 4px;
   cursor: pointer;
 }
 .control-center-menu .section.quick-actions .button .icon {
-  font-size: 16px;
-  background-color: var(--background2);
   min-height: 48px;
+  background-color: var(--background2);
   border-radius: var(--border-radius);
+  font-size: 16px;
   color: var(--text);
 }
 .control-center-menu .section.quick-actions .button .icon:hover {
@@ -1619,19 +1516,18 @@ which is 16 pixels same as the other sections. */
   background-color: var(--hover);
 }
 .control-center-menu .section.quick-actions .button .title {
-  font-size: var(--fontSize);
   margin: 4px 0 8px 0;
   padding: 0;
+  font-size: var(--fontSize);
   font-weight: var(--fontWeight);
   color: var(--text);
 }
-
 /* SLIDERS */
 .control-center-menu .section.sliders .slider {
+  margin: 0 4px 0 4px;
   background: transparent;
   border: none;
   min-height: 34px;
-  margin: 0 4px 0 4px;
 }
 .control-center-menu .section.sliders .slider .icon {
   font-size: 16px;
@@ -1645,27 +1541,26 @@ which is 16 pixels same as the other sections. */
   color: var(--text);
 }
 .control-center-menu .section.sliders .slider .source-selector {
+  margin-left: 4px;
+  background-color: var(--background);
+  border-radius: 6px;
   font-size: 12px;
   color: var(--text);
   width: 24px;
   height: 24px;
-  border-radius: 6px;
-  background-color: var(--background);
-  margin-left: 4px;
 }
 .control-center-menu .section.sliders .slider .source-selector:hover {
   background-color: var(--hover);
 }
-
 /* POWER PLAN & POWER MODE */
 .control-center-menu .section.power .plan-name,
 .control-center-menu .section.power .mode-name {
-  background: var(--accent);
-  border: 1px solid var(--border);
-  border-radius: var(--border-radius);
-  min-height: 36px;
   margin: 0 4px;
   padding: 6px 10px;
+  background: var(--accent);
+  border-radius: var(--border-radius);
+  border: 1px solid var(--border);
+  min-height: 36px;
   cursor: pointer;
 }
 .control-center-menu .section.power .plan-name:hover,
@@ -1689,7 +1584,6 @@ which is 16 pixels same as the other sections. */
   font-weight: 600;
   color: var(--accentText);
 }
-
 .control-center-menu .section.power .plan-name.disabled .title,
 .control-center-menu .section.power .mode-name.disabled .title {
   font-size: var(--fontSize);
@@ -1704,20 +1598,18 @@ which is 16 pixels same as the other sections. */
 }
 .control-center-menu .section.power .plan-name .icon,
 .control-center-menu .section.power .mode-name .icon {
-  color: var(--accentText);
   font-size: var(--iconSize);
+  color: var(--accentText);
 }
-
 .control-center-menu .section.power .plan-name.disabled .icon,
 .control-center-menu .section.power .mode-name.disabled .icon {
-  color: var(--text);
   font-size: var(--iconSize);
+  color: var(--text);
 }
-
 /* MEDIA CONTROLS */
 .control-center-menu .section.media {
-  background-color: transparent;
   padding: 12px;
+  background-color: transparent;
 }
 .control-center-menu .section.media .track-info {
   padding-left: 8px;
@@ -1733,33 +1625,30 @@ which is 16 pixels same as the other sections. */
   color: var(--subtext);
 }
 .control-center-menu .section.media .button {
-  font-size: var(--iconSize);
+  margin: 0 0 0 4px;
   background-color: var(--accent);
+  border-radius: 6px;
+  font-size: var(--iconSize);
   color: var(--accentText);
   min-width: 32px;
   min-height: 32px;
   max-width: 32px;
   max-height: 32px;
-  border-radius: 6px;
-  margin: 0 0 0 4px;
 }
-
 .control-center-menu .section.media .button.prev {
-  color: var(--accentText);
   background-color: var(--accent);
+  color: var(--accentText);
 }
 .control-center-menu .section.media .button.next {
-  color: var(--accentText);
   background-color: var(--accent);
+  color: var(--accentText);
 }
-
 .control-center-menu .section.media .button.prev.disabled {
   color: var(--text);
 }
 .control-center-menu .section.media .button.next.disabled {
   color: var(--text);
 }
-
 .control-center-menu .section.media .button:hover {
   background-color: var(--redFlash);
 }
@@ -1767,22 +1656,21 @@ which is 16 pixels same as the other sections. */
 .control-center-menu .section.media .button.disabled:hover {
   background-color: var(--background2);
 }
-
 /* Context menu styles for dropdowns and menus inside the Control Center panel */
 .control-center-menu .context-menu {
-  background-color: var(--background);
   padding: 4px 0px;
-  font-family: "Segoe UI Variable", "Segoe UI";
-  font-weight: var(--fontWeight);
-  font-size: var(--fontSize);
-  color: var(--text);
+  background-color: var(--background);
   border-radius: var(--border-radius);
   border: 1px solid var(--accent);
+  font-size: var(--fontSize);
+  font-weight: var(--fontWeight);
+  font-family: "Segoe UI Variable", "Segoe UI";
+  color: var(--text);
 }
 .control-center-menu .context-menu::item {
-  background-color: transparent;
-  padding: 6px 12px;
   margin: 2px 6px;
+  padding: 6px 12px;
+  background-color: transparent;
   border-radius: var(--border-radius3);
   min-width: 100px;
 }
@@ -1791,45 +1679,41 @@ which is 16 pixels same as the other sections. */
   color: var(--text);
 }
 .control-center-menu .context-menu::separator {
+  margin: 4px 0;
   height: 1px;
   background-color: var(--border);
-  margin: 4px 0;
 }
 .control-center-menu .context-menu::indicator:unchecked {
   width: 4px;
   height: 12px;
   margin-left: 0;
-  color: transparent;
   background-color: transparent;
+  color: transparent;
 }
 .control-center-menu .context-menu::indicator:checked {
   width: 4px;
+  margin-left: 0;
   height: 12px;
   background-color: var(--accent);
   border-radius: var(--border-radius3);
-  margin-left: 0;
 }
-
 .audio-visualizer-widget {
   padding-bottom: 1px;
 }
-
 .audio-visualizer-widget .audio-visualizer-canvas {
   qproperty-fillbrush: var(--accent);
 }
-
-/*test port */
-
-/*traffic */
+/* test port */
+/* traffic */
 .traffic-menu {
   background-color: var(--background);
-  border: 1px solid var(--border);
   border-radius: var(--border-radius);
+  border: 1px solid var(--border);
   min-width: 280px;
 }
 .traffic-menu .header {
-  border-bottom: 1px solid var(--border);
   background-color: transparent;
+  border-bottom: 1px solid var(--border);
 }
 .traffic-menu .header .title {
   padding: 8px;
@@ -1839,40 +1723,40 @@ which is 16 pixels same as the other sections. */
   color: var(--text);
 }
 .traffic-menu .header .reset-button {
-  font-size: 11px;
-  padding: 4px 8px;
   margin-right: 8px;
-  font-family: var(--system-font);
-  border-radius: var(--border-radius2);
-  font-weight: var(--fontWeight);
+  padding: 4px 8px;
   background-color: transparent;
+  border-radius: var(--border-radius2);
   border: none;
+  font-size: 11px;
+  font-weight: var(--fontWeight);
+  font-family: var(--system-font);
 }
 .traffic-menu .reset-button:hover {
-  color: var(--text);
   background-color: var(--hover);
   border: 1px solid var(--border);
+  color: var(--text);
 }
 .traffic-menu .reset-button:pressed {
-  color: var(--accentText);
   background-color: var(--accent);
   border: 1px solid var(--accent);
+  color: var(--accentText);
 }
 /* Speed column styles */
 .traffic-menu .download-speed,
 .traffic-menu .upload-speed {
-  background-color: transparent;
-  padding: 4px 10px;
   margin-right: 12px;
   margin-left: 12px;
   margin-top: 16px;
   margin-bottom: 0;
+  padding: 4px 10px;
+  background-color: transparent;
   border-bottom: 1px solid var(--border);
 }
 .traffic-menu .speed-separator {
+  margin: 32px 0 16px 0;
   max-width: 1px;
   background-color: var(--border);
-  margin: 32px 0 16px 0;
 }
 .traffic-menu .upload-speed-value,
 .traffic-menu .download-speed-value {
@@ -1883,27 +1767,26 @@ which is 16 pixels same as the other sections. */
 }
 .traffic-menu .upload-speed-unit,
 .traffic-menu .download-speed-unit {
-  font-size: 13px;
-  font-family: var(--system-font);
-  font-weight: var(--fontWeight);
-  color: var(--accent);
   padding-top: 4px;
+  font-size: 13px;
+  font-weight: var(--fontWeight);
+  font-family: var(--system-font);
+  color: var(--accent);
 }
 .traffic-menu .upload-speed-placeholder,
 .traffic-menu .download-speed-placeholder {
-  color: var(--subtext);
+  padding: 0 0 4px 0;
   font-size: 11px;
   font-family: var(--system-font);
-  padding: 0 0 4px 0;
+  color: var(--subtext);
 }
-
 /* Section and data styles */
 .traffic-menu .section-title {
+  margin-bottom: 4px;
   font-size: 12px;
   font-weight: var(--fontWeight);
-  color: var(--subtext);
-  margin-bottom: 4px;
   font-family: var(--system-font);
+  color: var(--subtext);
 }
 .traffic-menu .session-section,
 .traffic-menu .today-section,
@@ -1914,26 +1797,25 @@ which is 16 pixels same as the other sections. */
   border-bottom: 1px solid var(--border);
 }
 .traffic-menu .data-text {
-  font-size: 13px;
-  color: var(--subtext);
   padding: 2px 0;
+  font-size: 13px;
   font-family: var(--system-font);
+  color: var(--subtext);
 }
 .traffic-menu .data-value {
-  font-weight: var(--fontWeight);
+  padding: 2px 0;
   font-size: 13px;
+  font-weight: var(--fontWeight);
   font-family: var(--system-font);
   color: var(--text);
-  padding: 2px 0;
 }
-
 /* Interface and Internet info styles */
 .traffic-menu .interface-info,
 .traffic-menu .internet-info {
-  font-size: 12px;
-  color: var(--subtext);
   padding: 8px 0;
+  font-size: 12px;
   font-family: var(--system-font);
+  color: var(--subtext);
 }
 .traffic-menu .internet-info {
   background-color: var(--mutedBG);
@@ -1946,13 +1828,12 @@ which is 16 pixels same as the other sections. */
   background-color: transparent;
   color: var(--redFlash);
 }
-
-/*wifi*/
+/* wifi */
 .wifi-menu {
-  font-family: var(--system-font);
   background-color: var(--background);
-  border: 1px solid var(--border);
   border-radius: var(--border-radius);
+  border: 1px solid var(--border);
+  font-family: var(--system-font);
   min-height: 375px;
   min-width: 375px;
 }
@@ -1963,140 +1844,121 @@ which is 16 pixels same as the other sections. */
 }
 
 .wifi-menu .header {
-  font-family: var(--system-font);
-  font-size: 14px;
-  font-weight: var(--fontWeight);
   margin-bottom: 2px;
   padding: 12px;
   background-color: transparent;
-  color: var(--text);
   border-bottom: 1px solid var(--border);
-}
-
-.wifi-menu .error-message {
-  font-family: var(--system-font);
   font-size: 14px;
   font-weight: var(--fontWeight);
+  font-family: var(--system-font);
+  color: var(--text);
+}
+.wifi-menu .error-message {
   margin-bottom: 2px;
   padding: 12px;
   background-color: var(--redFlash);
-  color: var(--accentText);
   border-bottom: 1px solid var(--border);
+  font-size: 14px;
+  font-weight: var(--fontWeight);
+  font-family: var(--system-font);
+  color: var(--accentText);
 }
-
 .wifi-menu .wifi-list {
-  background-color: var(--background);
   margin-right: 3px;
+  background-color: var(--background);
 }
-
 .wifi-menu .wifi-item {
-  min-height: 35px;
-  padding: 2px 12px;
   margin: 2px 4px;
+  padding: 2px 12px;
+  min-height: 35px;
 }
-
 .wifi-menu .wifi-item:hover {
   background-color: var(--hover);
   border-radius: var(--border-radius2);
 }
-
 .wifi-menu .wifi-item[active="true"] {
   background-color: var(--background2);
-  font-size: 14px;
   border-radius: var(--border-radius2);
+  font-size: 14px;
   min-height: 80px;
 }
-
 .wifi-menu .wifi-item .icon {
-  font-family: "Segoe Fluent Icons";
-  font-size: 26px;
   margin-right: 10px;
+  font-size: 26px;
+  font-family: "Segoe Fluent Icons";
   color: var(--accent);
 }
-
 .wifi-menu .wifi-item .name {
-  font-family: var(--system-font);
-  font-size: 14px;
   margin-right: 10px;
+  font-size: 14px;
+  font-family: var(--system-font);
   color: var(--subtext);
 }
-
 .wifi-menu .wifi-item .password {
-  font-family: var(--system-font);
   background-color: transparent;
   font-size: 14px;
+  font-family: var(--system-font);
   color: var(--text);
 }
-
 .wifi-menu .wifi-item .status {
-  font-family: var(--system-font);
   font-size: 14px;
+  font-family: var(--system-font);
   color: var(--subtext);
 }
-
 .wifi-menu .wifi-item .strength {
-  font-family: var(--system-font);
   font-size: 14px;
+  font-family: var(--system-font);
   color: var(--accent);
 }
-
 .wifi-menu .wifi-item .controls-container {
   padding-top: 8px;
 }
-
 .wifi-menu .wifi-item .connect {
-  background-color: var(--background2);
-  color: var(--text);
   padding: 4px 30px;
+  background-color: var(--background2);
   border-radius: var(--border-radius2);
   border: none;
   font-size: 14px;
+  color: var(--text);
 }
-
 .wifi-menu .wifi-item .connect:hover {
   background-color: var(--hover);
 }
-
 .wifi-menu .wifi-item .connect:pressed {
   background-color: var(--accent);
   color: var(--accentText);
 }
-
 .wifi-menu .footer {
-  font-size: 12px;
-  font-weight: var(--fontWeight);
-  padding: 12px;
   margin-top: 2px;
-  color: var(--subtext);
+  padding: 12px;
   background-color: transparent;
   border-top: 1px solid var(--border);
+  font-size: 12px;
+  font-weight: var(--fontWeight);
+  color: var(--subtext);
 }
-
 .wifi-menu .footer .settings-button {
-  font-family: var(--system-font);
-  background-color: transparent;
-  border: none;
   padding: 0 2px;
-  min-width: 26px;
-  min-height: 26px;
-  color: var(--text);
-}
-
-.wifi-menu .footer .refresh-icon {
-  font-family: "Segoe Fluent Icons";
   background-color: transparent;
   border: none;
+  font-family: var(--system-font);
+  color: var(--text);
   min-width: 26px;
   min-height: 26px;
-  color: var(--text);
 }
-
+.wifi-menu .footer .refresh-icon {
+  background-color: transparent;
+  border: none;
+  font-family: "Segoe Fluent Icons";
+  color: var(--text);
+  min-width: 26px;
+  min-height: 26px;
+}
 .wifi-menu .footer .refresh-icon:hover {
   background-color: var(--hover);
   border-radius: var(--border-radius2);
 }
-
-/*bluetooth*/
+/* bluetooth */
 .bluetooth-widget .icon.bt-off,
 .bluetooth-widget .label.bt-off {
   color: var(--subtext);
@@ -2111,8 +1973,8 @@ which is 16 pixels same as the other sections. */
 }
 .bluetooth-menu {
   background: var(--background);
-  border: 1px solid var(--border);
   border-radius: var(--border-radius);
+  border: 1px solid var(--border);
   min-width: 360px;
   min-height: 480px;
 }
@@ -2128,24 +1990,24 @@ which is 16 pixels same as the other sections. */
   color: var(--text);
 }
 .bluetooth-menu .header .power-button {
+  margin-left: 8px;
+  padding: 4px 14px;
   background-color: var(--background2);
-  border: none;
   border-radius: var(--border-radius2);
-  color: var(--text);
+  border: none;
   font-size: 11px;
   font-weight: var(--fontWeight);
   font-family: var(--system-font);
-  padding: 4px 14px;
-  margin-left: 8px;
+  color: var(--text);
 }
 .bluetooth-menu .header .power-button:checked {
   background-color: var(--accent);
   color: var(--accentText);
 }
 .bluetooth-menu .progress-bar {
+  color: var(--accent);
   min-height: 2px;
   max-height: 2px;
-  color: var(--accent);
 }
 .bluetooth-menu .bluetooth-list {
   background-color: transparent;
@@ -2154,25 +2016,25 @@ which is 16 pixels same as the other sections. */
   background-color: transparent;
 }
 .bluetooth-menu .section-title {
+  padding: 10px 12px 4px;
   font-size: 12px;
   font-weight: var(--fontWeight);
   font-family: var(--system-font);
-  padding: 10px 12px 4px;
   color: var(--subtext);
 }
 .bluetooth-menu .error-message {
+  padding: 6px 12px;
+  background-color: var(--redFlash);
   font-size: 12px;
   font-weight: var(--fontWeight);
   font-family: var(--system-font);
-  padding: 6px 12px;
-  background-color: var(--redFlash);
   color: var(--accentText);
 }
 .bluetooth-menu .bluetooth-item {
-  min-height: 44px;
-  padding: 6px 12px;
   margin: 2px 4px;
+  padding: 6px 12px;
   border-radius: var(--border-radius2);
+  min-height: 44px;
 }
 .bluetooth-menu .bluetooth-item:hover {
   background-color: var(--hover);
@@ -2182,12 +2044,12 @@ which is 16 pixels same as the other sections. */
   border-radius: var(--border-radius2);
 }
 .bluetooth-menu .bluetooth-item .icon {
-  font-family: "Segoe Fluent Icons";
-  font-size: 18px;
   margin-right: 12px;
-  min-width: 28px;
+  font-size: 18px;
   font-weight: 400;
+  font-family: "Segoe Fluent Icons";
   color: var(--text);
+  min-width: 28px;
 }
 .bluetooth-menu .bluetooth-item .name {
   font-size: 14px;
@@ -2202,11 +2064,11 @@ which is 16 pixels same as the other sections. */
   color: var(--subtext);
 }
 .bluetooth-menu .bluetooth-item .battery {
+  padding-right: 6px;
   font-size: 13px;
   font-weight: var(--fontWeight);
   font-family: var(--system-font);
   color: var(--text);
-  padding-right: 6px;
 }
 .bluetooth-menu .bluetooth-item .battery-icon {
   font-size: 18px;
@@ -2219,14 +2081,14 @@ which is 16 pixels same as the other sections. */
   padding-bottom: 8px;
 }
 .bluetooth-menu .bluetooth-item .connect {
-  background-color: var(--background2);
-  color: var(--text);
   padding: 4px 12px;
+  background-color: var(--background2);
   border-radius: var(--border-radius2);
   border: none;
   font-size: 12px;
   font-weight: var(--fontWeight);
   font-family: var(--system-font);
+  color: var(--text);
 }
 .bluetooth-menu .bluetooth-item .connect:hover {
   background-color: var(--hover);
@@ -2245,30 +2107,28 @@ which is 16 pixels same as the other sections. */
   color: var(--text);
 }
 .bluetooth-menu .footer .scan-icon {
-  font-family: "Segoe Fluent Icons";
   background-color: transparent;
+  border-radius: var(--border-radius2);
   border: none;
   font-weight: 400;
+  font-family: "Segoe Fluent Icons";
+  color: var(--text);
   min-width: 28px;
   min-height: 28px;
-  color: var(--text);
-  border-radius: var(--border-radius2);
 }
 .bluetooth-menu .footer .scan-icon:hover {
   background-color: var(--hover);
 }
-
-/*gpu*/
+/* gpu */
 .gpu-popup {
   background-color: var(--background);
-  border: 1px solid var(--border);
   border-radius: var(--border-radius);
+  border: 1px solid var(--border);
   min-width: 400px;
 }
-
 .gpu-popup .header {
-  background: transparent;
   padding: 12px 16px;
+  background: transparent;
 }
 .gpu-popup .header .text {
   font-size: 16px;
@@ -2277,11 +2137,11 @@ which is 16 pixels same as the other sections. */
   color: var(--text);
 }
 .gpu-popup .header .pin-btn {
-  font-size: 14px;
-  background: transparent;
-  font-family: "Segoe Fluent Icons";
-  border: none;
   padding: 6px;
+  background: transparent;
+  border: none;
+  font-size: 14px;
+  font-family: "Segoe Fluent Icons";
   color: var(--subtext);
 }
 .gpu-popup .header .pin-btn:hover {
@@ -2308,38 +2168,38 @@ which is 16 pixels same as the other sections. */
   color: var(--border); /* set the grid line color */
 }
 .gpu-popup .graph-title {
-  font-size: 12px;
-  color: var(--subtext);
-  font-family: var(--system-font);
-  padding: 0px 0px 4px 14px;
   margin-top: 12px; /* Add top margin to separate from 2nd graph */
+  padding: 0px 0px 4px 14px;
+  font-size: 12px;
+  font-family: var(--system-font);
+  color: var(--subtext);
 }
 .gpu-popup .graph-title.first {
   margin-top: 0px; /* Remove top margin for the first graph title */
 }
 /* Stats grid */
 .gpu-popup .stats {
-  background: transparent;
   padding: 16px;
+  background: transparent;
 }
 .gpu-popup .stats .stat-item {
-  background-color: var(--background2);
-  border: 1px solid var(--border);
-  border-radius: var(--border-radius3);
-  padding: 8px 12px;
   margin: 8px;
+  padding: 8px 12px;
+  background-color: var(--background2);
+  border-radius: var(--border-radius3);
+  border: 1px solid var(--border);
 }
 .gpu-popup .stats .stat-label {
-  font-size: 13px;
-  color: var(--subtext);
-  font-family: var(--system-font);
-  font-weight: 400;
   padding: 6px 4px 2px 4px;
+  font-size: 13px;
+  font-weight: 400;
+  font-family: var(--system-font);
+  color: var(--subtext);
 }
 .gpu-popup .stats .stat-value {
+  padding: 0 4px 12px 4px;
   font-size: 20px;
   font-weight: 700;
-  color: var(--text);
   font-family: var(--system-font);
-  padding: 0 4px 12px 4px;
+  color: var(--text);
 }

@@ -1,1 +1,87 @@
-test
+{
+  "$schema": "https://raw.githubusercontent.com/LGUG2Z/komorebi/v0.1.28/schema.json",
+  "app_specific_configuration_path": "D:/Tools/komorebi_config/applications.json",
+  "window_hiding_behaviour": "Cloak",
+  "cross_monitor_move_behaviour": "Swap",
+  "default_workspace_padding": 6,
+  "default_container_padding": 6,
+  "border": false,
+  "animation": {
+    "enabled": true,
+    "duration": 200,
+    "fps": 60,
+    "style": "EaseOutSine"
+  },
+  "monitors": [
+    {
+      "workspaces": [
+        {
+          "name": "1",
+          "layout": "BSP"
+        },
+        {
+          "name": "2",
+          "layout": "BSP"
+        },
+        {
+          "name": "3",
+          "layout": "BSP"
+        },
+        {
+          "name": "4",
+          "layout": "BSP"
+        },
+        {
+          "name": "5",
+          "layout": "Scrolling"
+        }
+      ]
+    },
+    {
+      "workspaces": [
+        {
+          "name": "1",
+          "layout": "BSP"
+        },
+        {
+          "name": "2",
+          "layout": "BSP"
+        },
+        {
+          "name": "3",
+          "layout": "BSP"
+        },
+        {
+          "name": "4",
+          "layout": "BSP"
+        },
+        {
+          "name": "5",
+          "layout": "Scrolling"
+        }
+      ]
+    }
+  ],
+  "ignore_rules": [
+    {
+      "kind": "Exe",
+      "id": "Taskmgr.exe"
+    },
+    {
+      "kind": "Exe",
+      "id": "ControlPanel.exe"
+    },
+    {
+      "kind": "Class",
+      "id": "SunAwtDialog"
+    },
+    {
+      "kind": "Title",
+      "id": "Open"
+    },
+    {
+      "kind": "Title",
+      "id": "Save As"
+    }
+  ]
+}

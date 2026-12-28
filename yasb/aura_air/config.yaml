@@ -544,7 +544,7 @@ widgets:
     type: "yasb.grouper.GrouperWidget"
     options:
       class_name: "systeminfo-grouper"
-      widgets: ["memory", "cpu", "gpu", "battery"] # gpu
+      widgets: ["memory", "cpu", "gpu", "battery"]
       collapse_options:
         enabled: true
         expanded_label: "\uf053"
